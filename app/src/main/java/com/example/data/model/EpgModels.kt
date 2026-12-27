@@ -8,36 +8,30 @@ data class DefaultSourceSeed(
 
 object DefaultEpgSources {
     val exYuSources = listOf(
-        DefaultSourceSeed(
-            countryCode = "HR",
-            name = "Hrvatska",
-            url = "https://www.open-epg.com/files/croatia.xml.gz",
-        ),
-        DefaultSourceSeed(
-            countryCode = "RS",
-            name = "Srbija",
-            url = "https://www.open-epg.com/files/serbia.xml.gz",
-        ),
-        DefaultSourceSeed(
-            countryCode = "BA",
-            name = "Bosna i Hercegovina",
-            url = "https://www.open-epg.com/files/bosnia.xml.gz",
-        ),
-        DefaultSourceSeed(
-            countryCode = "SI",
-            name = "Slovenija",
-            url = "https://www.open-epg.com/files/slovenia.xml.gz",
-        ),
-        DefaultSourceSeed(
-            countryCode = "ME",
-            name = "Crna Gora",
-            url = "https://www.open-epg.com/files/montenegro.xml.gz",
-        ),
-        DefaultSourceSeed(
-            countryCode = "MK",
-            name = "Sjeverna Makedonija",
-            url = "https://www.open-epg.com/files/macedonia.xml.gz",
-        ),
+        DefaultSourceSeed("HR", "Hrvatska", "https://www.open-epg.com/files/croatia.xml.gz"),
+        DefaultSourceSeed("RS", "Srbija", "https://www.open-epg.com/files/serbia.xml.gz"),
+        DefaultSourceSeed("BA", "Bosna i Hercegovina", "https://www.open-epg.com/files/bosnia.xml.gz"),
+        DefaultSourceSeed("SI", "Slovenija", "https://www.open-epg.com/files/slovenia.xml.gz"),
+        DefaultSourceSeed("ME", "Crna Gora", "https://www.open-epg.com/files/montenegro.xml.gz"),
+        DefaultSourceSeed("MK", "Sjeverna Makedonija", "https://www.open-epg.com/files/macedonia.xml.gz"),
+        DefaultSourceSeed("DE", "Njemačka", "https://www.open-epg.com/files/germany.xml.gz"),
+        DefaultSourceSeed("AT", "Austrija", "https://www.open-epg.com/files/austria.xml.gz"),
+        DefaultSourceSeed("CH", "Švicarska", "https://www.open-epg.com/files/switzerland.xml.gz"),
+        DefaultSourceSeed("RO", "Rumunija", "https://www.open-epg.com/files/romania.xml.gz"),
+        DefaultSourceSeed("NL", "Holandija", "https://www.open-epg.com/files/netherlands.xml.gz"),
+        DefaultSourceSeed("SK", "Slovačka", "https://www.open-epg.com/files/slovakia.xml.gz"),
+        DefaultSourceSeed("CZ", "Češka", "https://www.open-epg.com/files/czech.xml.gz"),
+        DefaultSourceSeed("PL", "Poljska", "https://www.open-epg.com/files/poland.xml.gz"),
+        DefaultSourceSeed("HU", "Mađarska", "https://www.open-epg.com/files/hungary.xml.gz"),
+        DefaultSourceSeed("TR", "Turska", "https://www.open-epg.com/files/turkey.xml.gz"),
+        DefaultSourceSeed("AL", "Albanija", "https://www.open-epg.com/files/albania.xml.gz"),
+        DefaultSourceSeed("IT", "Italija", "https://www.open-epg.com/files/italy.xml.gz"),
+        DefaultSourceSeed("SE", "Švedska", "https://www.open-epg.com/files/sweden.xml.gz"),
+        DefaultSourceSeed("DK", "Danska", "https://www.open-epg.com/files/denmark.xml.gz"),
+        DefaultSourceSeed("FR", "Francuska", "https://www.open-epg.com/files/france.xml.gz"),
+        DefaultSourceSeed("BE", "Belgija", "https://www.open-epg.com/files/belgium.xml.gz"),
+        DefaultSourceSeed("GB", "Velika Britanija", "https://www.open-epg.com/files/unitedkingdom.xml.gz"),
+        DefaultSourceSeed("LU", "Luksemburg", "https://www.open-epg.com/files/luxembourg.xml.gz"),
     )
 }
 

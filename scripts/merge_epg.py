@@ -128,6 +128,7 @@ ALIAS_MAP = {
     "lov i ribolov": ["lov i ribolov", "the fishing and hunting"],
     "fishing and hunting": ["fishing and hunting", "the fishing and hunting", "lov i ribolov"],
     "pink media bh": ["pink bh"],
+    "pink media": ["pink bh"],
     "pink media m": ["pink m"],
     "pink crime mistery": ["pink crime and mystery"],
     "pink sci fi fantasy": ["pink sci fi and fantasy"],
@@ -140,11 +141,13 @@ ALIAS_MAP = {
     "alfa tv sa": ["alfa tv"],
     "rtv tk tuzla": ["rtv tk"],
     "tv tk slon": ["tv slon"],
-    "herceg novi tv": ["rtv herceg novi"],
+    "herceg novi tv": ["rtv herceg novi", "herceg novi"],
+    "herceg novi": ["rtv herceg novi"],
     "rtv niksic": ["tv niksic"],
     "rtv cg 3": ["rtcg 3", "rtcg sat"],
     "mne sport": ["mnesport 1"],
     "travel": ["travel channel"],
+    "travel serbia": ["travel channel"],
     "viasat explorer": ["viasat explore"],
     "nova serije": ["nova series"],
     "n1 hrvatski": ["n1"],
@@ -167,12 +170,29 @@ ALIAS_MAP = {
     "folk toxic": ["toxic folk"],
     "toxic music": ["toxic tv"],
     "duga": ["tv duga plus"],
-    # German / Austrian / Swiss (including Sky DE/AT)
+    "svet plus": ["kcn svet plus 3", "tv kcn svet plus 3", "tv svet"],
+    "kanal lov": ["lov i ribolov", "the fishing and hunting"],
+    # German / Austrian / Swiss (including Sky DE/AT & ORF 2 regional)
     "das erste": ["das erste", "ard"],
     "prosieben": ["prosieben", "pro 7", "pro7"],
     "pro 7": ["prosieben", "pro 7", "pro7"],
     "kabel eins": ["kabel eins", "kabel 1", "kabeleins"],
     "kabel 1": ["kabel eins", "kabel 1"],
+    "kabel eins classic": ["kabel eins classics", "kabel 1 classics"],
+    "curiosity": ["curiosity channel", "curiosity"],
+    "universal channel": ["universal tv", "universal channel"],
+    "deutsches musik fernsehen": ["dmf", "deutsches musikfernsehen"],
+    "puls24 ostereich": ["puls 24", "puls24"],
+    "r9 ostereich": ["r9", "r9 osterreich", "r9 austria"],
+    "canal plus au": ["canal plus first", "canal plus"],
+    "orf 2 wien": ["orf 2", "orf 2 w", "orf 2 wien"],
+    "orf 2 burgenland": ["orf 2", "orf 2 b", "orf 2 burgenland"],
+    "orf 2 oberosterreich": ["orf 2", "orf 2 o", "orf 2 oberosterreich"],
+    "orf 2 no": ["orf 2", "orf 2 n", "orf 2 niederosterreich"],
+    "orf 2 salzburg": ["orf 2", "orf 2 s", "orf 2 salzburg"],
+    "orf 2 steiermark": ["orf 2", "orf 2 st", "orf 2 steiermark"],
+    "orf 2 tirol": ["orf 2", "orf 2 t", "orf 2 tirol"],
+    "sportdigital": ["sportdigital fussball", "sportdigital1", "sportdigital"],
     "rtl2": ["rtlzwei", "rtl zwei", "rtl 2", "rtl ii", "rtl ketto"],
     "rtl 2": ["rtlzwei", "rtl zwei", "rtl 2", "rtl ii", "rtl ketto"],
     "nitro": ["nitro", "rtl nitro"],
@@ -187,7 +207,7 @@ ALIAS_MAP = {
     "cinema thriller": ["sky cinema thriller"],
     "cinema classics": ["sky cinema classics"],
     "cinema family": ["sky cinema family"],
-    "cinema hightlights": ["sky cinema highlights"],
+    "cinema hightlights": ["sky cinema highlights", "sky cinema special", "sky cinema best of"],
     "action": ["sky cinema action"],
     "documentaries": ["sky documentaries"],
     "nature": ["sky nature"],
@@ -217,6 +237,15 @@ ALIAS_MAP = {
     "suisse rts 1": ["rts 1", "rts un"],
     "rts deux": ["rts 2", "rts deux"],
     "orf sport plus": ["orf sport plus", "orf sport+"],
+    # Netherlands
+    "fox channel": ["star channel", "fox"],
+    "bbc entertainment": ["bbc nl", "bbc first", "bbc entertainment"],
+    "ziggo sport select": ["ziggo sport", "ziggo sport 1", "ziggo sport select"],
+    "ziggo sport voetbal": ["ziggo sport 2", "ziggo sport voetbal"],
+    "ziggo sport racing": ["ziggo sport 3", "ziggo sport racing"],
+    "ziggo sport golf": ["ziggo sport 4", "ziggo sport golf"],
+    "ziggo sport docu": ["ziggo sport 5", "ziggo sport docu"],
+    "ziggo sport extra": ["ziggo sport 6", "ziggo sport extra"],
     # Italian
     "rai uno": ["rai 1", "rai uno"],
     "rai due": ["rai 2", "rai due"],
@@ -243,11 +272,15 @@ ALIAS_MAP = {
     "digi 24 timisoara": ["digi 24", "digi24"],
     "romania tv int": ["romania tv"],
     "tvr timisoara": ["tvr timisoara", "tvr 1"],
+    "tnt": ["warner tv", "tnt"],
     "b1": ["b1 tv", "b1"],
     # Slovak
     "stv1": ["jednotka", "stv 1", "rtvs 1"],
     "stv2": ["dvojka", "stv 2", "rtvs 2"],
     "rtvs 24": ["24", "rtvs 24", "stvr 24"],
+    "joj plus 1": ["joj", "tv joj"],
+    "joj cinema plus 1": ["joj cinema"],
+    "joj wau": ["wau", "joj wau"],
     "tv nova": ["nova", "tv nova"],
     "sport": ["sport 1", "sport tv"],
     # Turkish
@@ -256,6 +289,7 @@ ALIAS_MAP = {
     "ntv turkiye": ["ntv"],
     "kanal 24": ["24", "24 tv", "kanal 24"],
     "trt 1": ["trt 1", "trt1"],
+    "tv 8 5": ["tv8 5", "tv 8 5", "tv85"],
     # Albanian
     "tvsh": ["rtsh 1", "tvsh"],
     "tvsh 2": ["rtsh 2", "tvsh 2"],
@@ -264,11 +298,11 @@ ALIAS_MAP = {
     # Russian
     "perviy kanal": ["pervyj kanal", "1 kanal", "perviy kanal", "channel one"],
     "pyatyy kanal": ["5 kanal", "pyatyj kanal", "pyatyy kanal"],
-    "rossija 1": ["rossiya 1", "russia 1"],
+    "rossija 1": ["rossiya 1", "russia 1", "russia 1 hd"],
     "russia 24h": ["rossiya 24", "russia 24"],
     "tnt russie": ["tnt", "tnt russia"],
     # International / Belgium / France / Scandinavia
-    "1 be": ["een", "vrt 1", "vrt een"],
+    "1 be": ["vrt 1", "een", "vrt een"],
     "2be belgien": ["vtm 2", "q2", "2be"],
     "be cine max": ["be cine", "be 1"],
     "blomberg news": ["bloomberg", "bloomberg tv", "bloomberg television"],
@@ -303,6 +337,8 @@ def normalize_base(raw: str, strip_trailing_country: bool = True) -> str:
     # Strip Open-EPG trailing .cc country TLD (e.g. "24Kitchen.ba", "HRT 1.hr")
     s = re.sub(r"\.[a-z]{2}$", "", s)
     s = s.replace("&", " and ").replace("+", " plus ")
+    # Separate attached HD/SD suffixes after digits (e.g. "24HD" -> "24 HD")
+    s = re.sub(r"(\d)(hd|sd|fhd|uhd)\b", r"\1 \2", s)
     # Remove *hevc* style tags
     s = re.sub(r"\*[^*]+\*", " ", s)
     # Remove parenthesized country/quality tags like (ro), (pl), (ch), (hd)
@@ -841,17 +877,29 @@ def write_epg_gz(channels_out, programmes_out):
     print(f"Wrote {OUTPUT_GZ}: {len(channels_out)} channels, {len(programmes_out)} programmes ({size_mb:.2f} MB)")
 
 
+# Include ALL channels from these 24 European countries (just like the original 6 Balkan feeds).
+# US (43 MB) and RU (13 MB) are filtered to matched playlist channels so epg.xml.gz stays compact
+# and well below GitHub's 50/100 MB limit and IPTV player memory limits.
+FULL_INCLUDE_COUNTRIES = {
+    "HR", "RS", "BA", "SI", "ME", "MK",
+    "DE", "AT", "CH", "RO", "NL", "SK", "CZ",
+    "PL", "HU", "TR", "AL", "IT", "SE", "DK",
+    "FR", "BE", "GB", "LU",
+}
+
+
 def main():
-    if not os.path.exists(PLAYLIST_JSON):
-        print(f"{PLAYLIST_JSON} not found; running Ex-YU fallback merge.")
-        fallback_merge_exyu()
-        return
+    playlist = []
+    if os.path.exists(PLAYLIST_JSON):
+        with open(PLAYLIST_JSON, "r", encoding="utf-8") as f:
+            playlist = json.load(f)
+        print(f"Loaded {len(playlist)} playlist channels from {PLAYLIST_JSON}")
+    else:
+        print(f"{PLAYLIST_JSON} not found; merging all channels from European countries.")
 
-    with open(PLAYLIST_JSON, "r", encoding="utf-8") as f:
-        playlist = json.load(f)
-    print(f"Loaded {len(playlist)} playlist channels from {PLAYLIST_JSON}")
-
-    cutoff = datetime.now(timezone.utc) - timedelta(hours=4)
+    now_utc = datetime.now(timezone.utc)
+    cutoff_past = now_utc - timedelta(hours=4)
+    cutoff_future = now_utc + timedelta(days=4)
 
     with tempfile.TemporaryDirectory(prefix="epg_cloud_") as tmp_dir:
         feeds = discover_and_download_country_feeds(tmp_dir)
@@ -859,77 +907,116 @@ def main():
             raise SystemExit("No EPG feeds downloaded; aborting update.")
 
         candidates, by_norm, by_compact, by_no_tv = index_all_channels(feeds)
-        selected, matched_count, skipped_count, unmatched = match_playlist(
-            playlist, candidates, by_norm, by_compact, by_no_tv
-        )
-        print(
-            f"Playlist matching: {matched_count} matched, {skipped_count} custom/VOD skipped, "
-            f"{len(unmatched)} unmatched -> {len(selected)} unique EPG channels."
-        )
-        if unmatched:
-            sample = ", ".join(f"{n}" for _, n in unmatched[:30])
-            print(f"Sample unmatched ({min(30, len(unmatched))}/{len(unmatched)}): {sample}")
+        selected = {}
+        if playlist:
+            selected, matched_count, skipped_count, unmatched = match_playlist(
+                playlist, candidates, by_norm, by_compact, by_no_tv
+            )
+            print(
+                f"Playlist matching: {matched_count} matched, {skipped_count} custom/VOD skipped, "
+                f"{len(unmatched)} unmatched -> {len(selected)} playlist-matched EPG channels."
+            )
 
-        if not selected:
-            raise SystemExit("Zero channels matched; aborting update.")
-
-        # Build unique channel IDs in case two countries share a channel id
-        # and group selected cids per feed for fast second-pass programme extraction.
+        # Include ALL channels from FULL_INCLUDE_COUNTRIES plus all playlist-matched channels
+        # (from any country including US/RU), injecting exact playlist aliases onto matched ones.
         per_feed_cid_map = {}  # feed_idx -> {orig_cid: final_cid}
         used_final_cids = set()
         channels_out = []
 
-        for (fidx, orig_cid), entry in selected.items():
-            cand = entry["cand"]
+        for cand in candidates:
+            key = (cand["feed_idx"], cand["cid"])
+            matched_entry = selected.get(key)
+            if cand["country"] not in FULL_INCLUDE_COUNTRIES and matched_entry is None:
+                continue
+
+            orig_cid = cand["cid"]
             final_cid = orig_cid
             if final_cid in used_final_cids:
                 final_cid = f"{orig_cid}.{cand['country'].lower()}"
+                suffix = 2
+                while final_cid in used_final_cids:
+                    final_cid = f"{orig_cid}.{cand['country'].lower()}{suffix}"
+                    suffix += 1
             used_final_cids.add(final_cid)
-            per_feed_cid_map.setdefault(fidx, {})[orig_cid] = final_cid
+            per_feed_cid_map.setdefault(cand["feed_idx"], {})[orig_cid] = final_cid
 
-            elem = ET.fromstring(cand["elem_xml"])
-            elem.set("id", final_cid)
-            existing = {
-                (dn.text or "").strip()
-                for dn in elem.findall("display-name")
-                if (dn.text or "").strip()
-            }
-            for alias in entry["aliases"]:
-                if alias not in existing:
-                    dn = ET.SubElement(elem, "display-name")
-                    dn.text = alias
-                    existing.add(alias)
-            channels_out.append(ET.tostring(elem, encoding="unicode"))
+            if matched_entry is not None:
+                elem = ET.fromstring(cand["elem_xml"])
+                elem.set("id", final_cid)
+                existing = {
+                    (dn.text or "").strip()
+                    for dn in elem.findall("display-name")
+                    if (dn.text or "").strip()
+                }
+                for alias in matched_entry["aliases"]:
+                    if alias not in existing:
+                        dn = ET.SubElement(elem, "display-name")
+                        dn.text = alias
+                        existing.add(alias)
+                channels_out.append(ET.tostring(elem, encoding="unicode"))
+            elif final_cid != orig_cid:
+                elem = ET.fromstring(cand["elem_xml"])
+                elem.set("id", final_cid)
+                channels_out.append(ET.tostring(elem, encoding="unicode"))
+            else:
+                channels_out.append(cand["elem_xml"])
 
-        # Pass 2: stream programmes ONLY for selected channels in each feed
+        if not channels_out:
+            raise SystemExit("Zero channels selected; aborting update.")
+
+        # Stream channels and programmes directly to epg.xml.gz to keep RAM low
         feed_by_idx = {f["idx"]: f for f in feeds}
-        seen_programmes = set()
-        programmes_out = []
+        tmp_path = OUTPUT_GZ + ".tmp"
+        programme_count = 0
 
-        for fidx, cid_map in per_feed_cid_map.items():
-            feed = feed_by_idx[fidx]
-            try:
-                with open_feed_stream(feed["path"]) as stream:
-                    for _, elem in ET.iterparse(stream, events=("end",)):
-                        if elem.tag == "programme":
-                            orig_cid = (elem.attrib.get("channel") or "").strip()
-                            final_cid = cid_map.get(orig_cid)
-                            if final_cid is not None:
-                                start = (elem.attrib.get("start") or "").strip()
-                                stop_dt = parse_xmltv_time((elem.attrib.get("stop") or "").strip())
-                                if not (stop_dt and stop_dt < cutoff):
-                                    key = (final_cid, start)
-                                    if start and key not in seen_programmes:
-                                        seen_programmes.add(key)
-                                        elem.set("channel", final_cid)
-                                        programmes_out.append(ET.tostring(elem, encoding="unicode"))
-                            elem.clear()
-                        elif elem.tag == "channel":
-                            elem.clear()
-            except Exception as exc:
-                print(f"Warning: failed extracting programmes from {feed['url']}: {exc}")
+        with gzip.open(tmp_path, "wt", encoding="utf-8", compresslevel=9) as out:
+            out.write('<?xml version="1.0" encoding="UTF-8"?>\n')
+            out.write('<tv generator-info-name="EPG Cloud Full Europe + Playlist Merger">\n')
+            for ch in channels_out:
+                out.write(ch)
+                if not ch.endswith("\n"):
+                    out.write("\n")
 
-        write_epg_gz(channels_out, programmes_out)
+            for fidx, cid_map in per_feed_cid_map.items():
+                feed = feed_by_idx[fidx]
+                seen_in_feed = set()
+                try:
+                    with open_feed_stream(feed["path"]) as stream:
+                        for _, elem in ET.iterparse(stream, events=("end",)):
+                            if elem.tag == "programme":
+                                orig_cid = (elem.attrib.get("channel") or "").strip()
+                                final_cid = cid_map.get(orig_cid)
+                                if final_cid is not None:
+                                    start = (elem.attrib.get("start") or "").strip()
+                                    start_dt = parse_xmltv_time(start)
+                                    stop_dt = parse_xmltv_time((elem.attrib.get("stop") or "").strip())
+                                    if (stop_dt is None or stop_dt >= cutoff_past) and (
+                                        start_dt is None or start_dt <= cutoff_future
+                                    ):
+                                        pkey = (final_cid, start)
+                                        if start and pkey not in seen_in_feed:
+                                            seen_in_feed.add(pkey)
+                                            if final_cid != orig_cid:
+                                                elem.set("channel", final_cid)
+                                            pr_xml = ET.tostring(elem, encoding="unicode")
+                                            out.write(pr_xml)
+                                            if not pr_xml.endswith("\n"):
+                                                out.write("\n")
+                                            programme_count += 1
+                                elem.clear()
+                            elif elem.tag == "channel":
+                                elem.clear()
+                except Exception as exc:
+                    print(f"Warning: failed extracting programmes from {feed['url']}: {exc}")
+
+            out.write("</tv>\n")
+
+        os.replace(tmp_path, OUTPUT_GZ)
+        size_mb = os.path.getsize(OUTPUT_GZ) / (1024 * 1024)
+        print(
+            f"Wrote {OUTPUT_GZ}: {len(channels_out)} total channels, "
+            f"{programme_count} programmes ({size_mb:.2f} MB)"
+        )
 
 
 if __name__ == "__main__":
