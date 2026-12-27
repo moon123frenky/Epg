@@ -1,0 +1,40 @@
+name: Daily Ex-YU EPG Update
+
+on:
+  push:
+    paths:
+      - 'scripts/merge_epg.py'
+      - '.github/workflows/epg-daily.yml'
+  schedule:
+    - cron: '15 3 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-epg:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Fetch and merge 6 Ex-YU EPG sources
+        run: python3 scripts/merge_epg.py
+
+      - name: Commit updated epg.xml.gz
+        run: |
+          git config user.name "EPG Cloud Bot"
+          git config user.email "epg-bot@users.noreply.github.com"
+          git add epg.xml.gz
+          if git diff --cached --quiet; then
+            echo "No EPG changes detected."
+          else
+            git commit -m "chore(epg): daily merged Ex-YU EPG update"
+            git push origin HEAD:${{ github.ref_name }}
+          fi

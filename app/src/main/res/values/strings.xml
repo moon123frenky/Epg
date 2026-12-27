@@ -1,0 +1,36 @@
+<resources>
+    <string name="app_name">EPG Cloud</string>
+    <string name="nav_dashboard">Pregled</string>
+    <string name="nav_cloud">Cloud</string>
+    <string name="nav_sources">Izvori</string>
+    <string name="nav_channels">Kanali</string>
+    <string name="action_sync_now">Ažuriraj EPG sada</string>
+    <string name="action_syncing">Spajanje EPG-a…</string>
+    <string name="action_copy_link">Kopiraj link</string>
+    <string name="action_share_file">Podijeli .xml.gz</string>
+    <string name="action_add_source">Dodaj izvor</string>
+    <string name="action_deploy_cloud">Podigni na Cloud</string>
+    <string name="action_trigger_cloud">Ažuriraj na Cloudu</string>
+    <string name="label_merged_link">Jedinstveni link za player</string>
+    <string name="label_cloud_link">Cloud HTTPS link (24/7)</string>
+    <string name="label_local_link">Lokalni HTTP link</string>
+    <string name="label_lan_link">Mrežni LAN link (TV / Box)</string>
+    <string name="label_daily_schedule">Automatsko dnevno ažuriranje</string>
+    <string name="label_channels_count">Kanala</string>
+    <string name="label_programmes_count">Emisija</string>
+    <string name="label_file_size">Veličina</string>
+    <string name="label_last_update">Zadnje ažuriranje</string>
+    <string name="status_never_synced">Nije ažurirano</string>
+    <string name="cd_hero_banner">Ilustracija spajanja šest EPG izvora u jedan cloud link</string>
+    <string name="cd_copy_link">Kopiraj link u međuspremnik</string>
+    <string name="cd_share_file">Podijeli spojenu EPG datoteku</string>
+    <string name="cd_delete_source">Ukloni EPG izvor</string>
+    <string name="cd_clear_search">Očisti pretragu</string>
+    <string name="cd_server_status">Status lokalnog EPG poslužitelja</string>
+    <string name="cd_cloud_status">Status Cloud objave</string>
+    <string name="cd_close">Zatvori</string>
+    <string name="msg_link_copied">Link kopiran u međuspremnik</string>
+    <string name="msg_tvgid_copied">tvg-id kopiran</string>
+    <string name="msg_yaml_copied">GitHub Actions YAML kopiran</string>
+    <string name="msg_script_copied">Python skripta kopirana</string>
+</resources>

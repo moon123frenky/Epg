@@ -1,0 +1,6 @@
+{
+  "name": "EPG Cloud",
+  "description": "Objedinjuje Ex-YU EPG izvore u jedan link za IPTV playere s automatskim dnevnim ažuriranjem i podizanjem na cloud.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
