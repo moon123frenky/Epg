@@ -6,6 +6,7 @@ on:
       - 'scripts/merge_epg.py'
       - 'scripts/playlist_channels.json'
       - '.github/workflows/epg-daily.yml'
+      - 'epg.xml.gz'
   schedule:
     - cron: '15 3 * * *'
   workflow_dispatch:
@@ -15,6 +16,7 @@ permissions:
 
 jobs:
   update-epg:
+    if: github.actor != 'github-actions[bot]'
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
