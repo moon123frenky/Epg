@@ -17,3 +17,6 @@ local.properties
 .env
 debug.keystore
 .android-preview/
+public/assets/aistudio/
+*.m3u
+*.m3u8

@@ -1,0 +1,4130 @@
+[
+  {
+    "group": "SRPSKI ( SERBIA )",
+    "name": "INFO Kanal"
+  },
+  {
+    "group": "SRPSKI ( SERBIA )",
+    "name": "RTS 1"
+  },
+  {
+    "group": "SRPSKI ( SERBIA )",
+    "name": "RTS 2"
+  },
+  {
+    "group": "SRPSKI ( SERBIA )",
+    "name": "RTS 3"
+  },
+  {
+    "group": "SRPSKI ( SERBIA )",
+    "name": "RTS Svet"
+  },
+  {
+    "group": "SRPSKI ( SERBIA )",
+    "name": "PrvaTV"
+  },
+  {
+    "group": "SRPSKI ( SERBIA )",
+    "name": "Pink TV"
+  },
+  {
+    "group": "SRPSKI ( SERBIA )",
+    "name": "Una TV Srbija"
+  },
+  {
+    "group": "SRPSKI ( SERBIA )",
+    "name": "N1 TV"
+  },
+  {
+    "group": "SRPSKI ( SERBIA )",
+    "name": "Kurir TV HD"
+  },
+  {
+    "group": "SRPSKI ( SERBIA )",
+    "name": "Tanjug TV HD *hevc*"
+  },
+  {
+    "group": "SRPSKI ( SERBIA )",
+    "name": "Blic TV HD"
+  },
+  {
+    "group": "SRPSKI ( SERBIA )",
+    "name": "TV K1"
+  },
+  {
+    "group": "SRPSKI ( SERBIA )",
+    "name": "Insajder TV"
+  },
+  {
+    "group": "SRPSKI ( SERBIA )",
+    "name": "Informer TV HD"
+  },
+  {
+    "group": "SRPSKI ( SERBIA )",
+    "name": "Euronews Srbija"
+  },
+  {
+    "group": "SRPSKI ( SERBIA )",
+    "name": "Russia Today Balkan"
+  },
+  {
+    "group": "SRPSKI ( SERBIA )",
+    "name": "Newsmax Balkan"
+  },
+  {
+    "group": "SRPSKI ( SERBIA )",
+    "name": "B92"
+  },
+  {
+    "group": "SRPSKI ( SERBIA )",
+    "name": "Nova TV S"
+  },
+  {
+    "group": "SRPSKI ( SERBIA )",
+    "name": "Nova TV S."
+  },
+  {
+    "group": "SRPSKI ( SERBIA )",
+    "name": "RedTV Hevc"
+  },
+  {
+    "group": "SRPSKI ( SERBIA )",
+    "name": "Hype TV"
+  },
+  {
+    "group": "SRPSKI ( SERBIA )",
+    "name": "Prva Plus"
+  },
+  {
+    "group": "SRPSKI ( SERBIA )",
+    "name": "Prva Max"
+  },
+  {
+    "group": "SRPSKI ( SERBIA )",
+    "name": "Prva World"
+  },
+  {
+    "group": "SRPSKI ( SERBIA )",
+    "name": "Prva Life"
+  },
+  {
+    "group": "SRPSKI ( SERBIA )",
+    "name": "Prva Kick"
+  },
+  {
+    "group": "SRPSKI ( SERBIA )",
+    "name": "Prva Files"
+  },
+  {
+    "group": "SRPSKI ( SERBIA )",
+    "name": "Happy"
+  },
+  {
+    "group": "SRPSKI ( SERBIA )",
+    "name": "Happy Reality"
+  },
+  {
+    "group": "SRPSKI ( SERBIA )",
+    "name": "RTRS"
+  },
+  {
+    "group": "SRPSKI ( SERBIA )",
+    "name": "RTV 1"
+  },
+  {
+    "group": "SRPSKI ( SERBIA )",
+    "name": "RTV 2"
+  },
+  {
+    "group": "SRPSKI ( SERBIA )",
+    "name": "STUDIO B"
+  },
+  {
+    "group": "SRPSKI ( SERBIA )",
+    "name": "KCN 1"
+  },
+  {
+    "group": "SRPSKI ( SERBIA )",
+    "name": "RTS Drama"
+  },
+  {
+    "group": "SRPSKI ( SERBIA )",
+    "name": "RTS Trezor"
+  },
+  {
+    "group": "SRPSKI ( SERBIA )",
+    "name": "RTS Zivot"
+  },
+  {
+    "group": "SRPSKI ( SERBIA )",
+    "name": "RTS Kolo"
+  },
+  {
+    "group": "SRPSKI ( SERBIA )",
+    "name": "RTS Poletarac"
+  },
+  {
+    "group": "SRPSKI ( SERBIA )",
+    "name": "Hram TV"
+  },
+  {
+    "group": "SRPSKI ( SERBIA )",
+    "name": "Blagoslov _TV"
+  },
+  {
+    "group": "SRPSKI ( SERBIA )",
+    "name": "Blagovesti TV"
+  },
+  {
+    "group": "SRPSKI ( SERBIA )",
+    "name": "NASA TV - Timisoara"
+  },
+  {
+    "group": "SRPSKI ( SERBIA )",
+    "name": "KTV Zrenjanin"
+  },
+  {
+    "group": "SRPSKI ( SERBIA )",
+    "name": "RTV Novi Pazar"
+  },
+  {
+    "group": "SRPSKI ( SERBIA )",
+    "name": "SAT TV Pozarevac"
+  },
+  {
+    "group": "SRPSKI ( SERBIA )",
+    "name": "Santos TV"
+  },
+  {
+    "group": "SRPSKI ( SERBIA )",
+    "name": "Sremska TV"
+  },
+  {
+    "group": "SRPSKI ( SERBIA )",
+    "name": "TV Kladovo"
+  },
+  {
+    "group": "SRPSKI ( SERBIA )",
+    "name": "TV Petrovec"
+  },
+  {
+    "group": "SRPSKI ( SERBIA )",
+    "name": "TV Lav"
+  },
+  {
+    "group": "SRPSKI ( SERBIA )",
+    "name": "ISTOK TV"
+  },
+  {
+    "group": "SRPSKI ( SERBIA )",
+    "name": "Palma Plus"
+  },
+  {
+    "group": "SRPSKI ( SERBIA )",
+    "name": "TV Jasenica"
+  },
+  {
+    "group": "SRPSKI ( SERBIA )",
+    "name": "TV Kanal M"
+  },
+  {
+    "group": "SRPSKI ( SERBIA )",
+    "name": "Belle Amie Nis"
+  },
+  {
+    "group": "SRPSKI ( SERBIA )",
+    "name": "TV Podrinje"
+  },
+  {
+    "group": "SRPSKI ( SERBIA )",
+    "name": "Balkan TV"
+  },
+  {
+    "group": "HRVATSKI ( CROATIA )",
+    "name": "HRT 1"
+  },
+  {
+    "group": "HRVATSKI ( CROATIA )",
+    "name": "HRT 2"
+  },
+  {
+    "group": "HRVATSKI ( CROATIA )",
+    "name": "HRT 2 HD *hevc*"
+  },
+  {
+    "group": "HRVATSKI ( CROATIA )",
+    "name": "HRT 3"
+  },
+  {
+    "group": "HRVATSKI ( CROATIA )",
+    "name": "HRT 4"
+  },
+  {
+    "group": "HRVATSKI ( CROATIA )",
+    "name": "HRT 5 Int"
+  },
+  {
+    "group": "HRVATSKI ( CROATIA )",
+    "name": "Nova TV FullHD *hevc*"
+  },
+  {
+    "group": "HRVATSKI ( CROATIA )",
+    "name": "Nova TV"
+  },
+  {
+    "group": "HRVATSKI ( CROATIA )",
+    "name": "RTL"
+  },
+  {
+    "group": "HRVATSKI ( CROATIA )",
+    "name": "RTL 2"
+  },
+  {
+    "group": "HRVATSKI ( CROATIA )",
+    "name": "Doma"
+  },
+  {
+    "group": "HRVATSKI ( CROATIA )",
+    "name": "RTL Adria *hevc*"
+  },
+  {
+    "group": "HRVATSKI ( CROATIA )",
+    "name": "RTL Living"
+  },
+  {
+    "group": "HRVATSKI ( CROATIA )",
+    "name": "RTL Passion",
+    "raw_name": "RTL Passion "
+  },
+  {
+    "group": "HRVATSKI ( CROATIA )",
+    "name": "RTL Crime"
+  },
+  {
+    "group": "HRVATSKI ( CROATIA )",
+    "name": "RTL Croatia World"
+  },
+  {
+    "group": "HRVATSKI ( CROATIA )",
+    "name": "Laudato TV"
+  },
+  {
+    "group": "HRVATSKI ( CROATIA )",
+    "name": "N1 Hrvatski"
+  },
+  {
+    "group": "HRVATSKI ( CROATIA )",
+    "name": "Otvorena TV"
+  },
+  {
+    "group": "HRVATSKI ( CROATIA )",
+    "name": "Klasik TV"
+  },
+  {
+    "group": "HRVATSKI ( CROATIA )",
+    "name": "Z1"
+  },
+  {
+    "group": "HRVATSKI ( CROATIA )",
+    "name": "Blue Televizija"
+  },
+  {
+    "group": "HRVATSKI ( CROATIA )",
+    "name": "Televizija Dalmacija"
+  },
+  {
+    "group": "HRVATSKI ( CROATIA )",
+    "name": "Jadran TV"
+  },
+  {
+    "group": "HRVATSKI ( CROATIA )",
+    "name": "KanalRi"
+  },
+  {
+    "group": "HRVATSKI ( CROATIA )",
+    "name": "TV Nova"
+  },
+  {
+    "group": "HRVATSKI ( CROATIA )",
+    "name": "VTV Varazdin"
+  },
+  {
+    "group": "HRVATSKI ( CROATIA )",
+    "name": "Osjecka TV"
+  },
+  {
+    "group": "HRVATSKI ( CROATIA )",
+    "name": "Slavonska TV"
+  },
+  {
+    "group": "HRVATSKI ( CROATIA )",
+    "name": "Vinkovacka tv"
+  },
+  {
+    "group": "HRVATSKI ( CROATIA )",
+    "name": "TV Zapad"
+  },
+  {
+    "group": "HRVATSKI ( CROATIA )",
+    "name": "Aurora TV"
+  },
+  {
+    "group": "HRVATSKI ( CROATIA )",
+    "name": "Medjugorje misa uzivo"
+  },
+  {
+    "group": "HRVATSKI ( CROATIA )",
+    "name": "Medjugorje TV int"
+  },
+  {
+    "group": "BOSANSKI ( BOSNIA )",
+    "name": "N1 BiH"
+  },
+  {
+    "group": "BOSANSKI ( BOSNIA )",
+    "name": "BHT 1  HD"
+  },
+  {
+    "group": "BOSANSKI ( BOSNIA )",
+    "name": "BHT 1"
+  },
+  {
+    "group": "BOSANSKI ( BOSNIA )",
+    "name": "FTV"
+  },
+  {
+    "group": "BOSANSKI ( BOSNIA )",
+    "name": "OBN"
+  },
+  {
+    "group": "BOSANSKI ( BOSNIA )",
+    "name": "Nova BH"
+  },
+  {
+    "group": "BOSANSKI ( BOSNIA )",
+    "name": "Pink Media BH"
+  },
+  {
+    "group": "BOSANSKI ( BOSNIA )",
+    "name": "HTV"
+  },
+  {
+    "group": "BOSANSKI ( BOSNIA )",
+    "name": "HTV 2"
+  },
+  {
+    "group": "BOSANSKI ( BOSNIA )",
+    "name": "RTRS."
+  },
+  {
+    "group": "BOSANSKI ( BOSNIA )",
+    "name": "RTRS Plus"
+  },
+  {
+    "group": "BOSANSKI ( BOSNIA )",
+    "name": "BN Televizija"
+  },
+  {
+    "group": "BOSANSKI ( BOSNIA )",
+    "name": "BN Televizija 2"
+  },
+  {
+    "group": "BOSANSKI ( BOSNIA )",
+    "name": "Face TV HD"
+  },
+  {
+    "group": "BOSANSKI ( BOSNIA )",
+    "name": "Face TV"
+  },
+  {
+    "group": "BOSANSKI ( BOSNIA )",
+    "name": "O KANAL BIH"
+  },
+  {
+    "group": "BOSANSKI ( BOSNIA )",
+    "name": "Alfa TV Sa"
+  },
+  {
+    "group": "BOSANSKI ( BOSNIA )",
+    "name": "RTV HiT"
+  },
+  {
+    "group": "BOSANSKI ( BOSNIA )",
+    "name": "HTV Stil i Zivot"
+  },
+  {
+    "group": "BOSANSKI ( BOSNIA )",
+    "name": "RTV HB"
+  },
+  {
+    "group": "BOSANSKI ( BOSNIA )",
+    "name": "NTV Arena"
+  },
+  {
+    "group": "BOSANSKI ( BOSNIA )",
+    "name": "Alternativna TV"
+  },
+  {
+    "group": "BOSANSKI ( BOSNIA )",
+    "name": "NTV IC Kakanj"
+  },
+  {
+    "group": "BOSANSKI ( BOSNIA )",
+    "name": "Herceg TV"
+  },
+  {
+    "group": "BOSANSKI ( BOSNIA )",
+    "name": "NTV Patria"
+  },
+  {
+    "group": "BOSANSKI ( BOSNIA )",
+    "name": "TV K3 Prnjavor"
+  },
+  {
+    "group": "BOSANSKI ( BOSNIA )",
+    "name": "TV Prijedor"
+  },
+  {
+    "group": "BOSANSKI ( BOSNIA )",
+    "name": "City TV"
+  },
+  {
+    "group": "BOSANSKI ( BOSNIA )",
+    "name": "TataBrada TV"
+  },
+  {
+    "group": "BOSANSKI ( BOSNIA )",
+    "name": "TV Glas Drine"
+  },
+  {
+    "group": "BOSANSKI ( BOSNIA )",
+    "name": "TV TK Slon"
+  },
+  {
+    "group": "BOSANSKI ( BOSNIA )",
+    "name": "RTV TK Tuzla"
+  },
+  {
+    "group": "BOSANSKI ( BOSNIA )",
+    "name": "Tv Sarajevo"
+  },
+  {
+    "group": "BOSANSKI ( BOSNIA )",
+    "name": "RTV Visoko"
+  },
+  {
+    "group": "BOSANSKI ( BOSNIA )",
+    "name": "Super TV BiH"
+  },
+  {
+    "group": "BOSANSKI ( BOSNIA )",
+    "name": "TV Vogosca BNV"
+  },
+  {
+    "group": "BOSANSKI ( BOSNIA )",
+    "name": "TV Podrinje BH"
+  },
+  {
+    "group": "BOSANSKI ( BOSNIA )",
+    "name": "MTV Igman"
+  },
+  {
+    "group": "BOSANSKI ( BOSNIA )",
+    "name": "Saudi KSA"
+  },
+  {
+    "group": "BOSANSKI ( BOSNIA )",
+    "name": "Saudi Sunna TV"
+  },
+  {
+    "group": "BOSANSKI ( BOSNIA )",
+    "name": "Televizija 5"
+  },
+  {
+    "group": "BOSANSKI ( BOSNIA )",
+    "name": "RTV BIR"
+  },
+  {
+    "group": "BOSANSKI ( BOSNIA )",
+    "name": "Sandzak TV"
+  },
+  {
+    "group": "BOSANSKI ( BOSNIA )",
+    "name": "Rtv Zenica"
+  },
+  {
+    "group": "BOSANSKI ( BOSNIA )",
+    "name": "RTV USK"
+  },
+  {
+    "group": "BOSANSKI ( BOSNIA )",
+    "name": "TV Cazin"
+  },
+  {
+    "group": "BOSANSKI ( BOSNIA )",
+    "name": "TV Tesanj BiH",
+    "raw_name": "TV Tesanj BiH "
+  },
+  {
+    "group": "BOSANSKI ( BOSNIA )",
+    "name": "TV Bugojno"
+  },
+  {
+    "group": "BOSANSKI ( BOSNIA )",
+    "name": "Kanal 6 Travnik"
+  },
+  {
+    "group": "BOSANSKI ( BOSNIA )",
+    "name": "RTV Sana A1"
+  },
+  {
+    "group": "BOSANSKI ( BOSNIA )",
+    "name": "TV Historija"
+  },
+  {
+    "group": "SLOVENSKI ( SLOVENIA )",
+    "name": "SLO TV1"
+  },
+  {
+    "group": "SLOVENSKI ( SLOVENIA )",
+    "name": "SLO TV1 SD"
+  },
+  {
+    "group": "SLOVENSKI ( SLOVENIA )",
+    "name": "SLO TV2"
+  },
+  {
+    "group": "SLOVENSKI ( SLOVENIA )",
+    "name": "SLO TV2 SD"
+  },
+  {
+    "group": "SLOVENSKI ( SLOVENIA )",
+    "name": "SLO TV3"
+  },
+  {
+    "group": "SLOVENSKI ( SLOVENIA )",
+    "name": "SLO TV3 SD"
+  },
+  {
+    "group": "SLOVENSKI ( SLOVENIA )",
+    "name": "Kanal A"
+  },
+  {
+    "group": "SLOVENSKI ( SLOVENIA )",
+    "name": "Kanal A SD"
+  },
+  {
+    "group": "SLOVENSKI ( SLOVENIA )",
+    "name": "Planet TV"
+  },
+  {
+    "group": "SLOVENSKI ( SLOVENIA )",
+    "name": "Planet TV SD"
+  },
+  {
+    "group": "SLOVENSKI ( SLOVENIA )",
+    "name": "Planet 2 TV"
+  },
+  {
+    "group": "SLOVENSKI ( SLOVENIA )",
+    "name": "Planet 2 SD"
+  },
+  {
+    "group": "SLOVENSKI ( SLOVENIA )",
+    "name": "Planet Plus"
+  },
+  {
+    "group": "SLOVENSKI ( SLOVENIA )",
+    "name": "Planet Plus TV SD"
+  },
+  {
+    "group": "SLOVENSKI ( SLOVENIA )",
+    "name": "AMC SLO"
+  },
+  {
+    "group": "SLOVENSKI ( SLOVENIA )",
+    "name": "Nova 24 SLO"
+  },
+  {
+    "group": "SLOVENSKI ( SLOVENIA )",
+    "name": "Nova 24 SLO SD"
+  },
+  {
+    "group": "SLOVENSKI ( SLOVENIA )",
+    "name": "2 Nova 24 TV"
+  },
+  {
+    "group": "SLOVENSKI ( SLOVENIA )",
+    "name": "TV3 Medias"
+  },
+  {
+    "group": "SLOVENSKI ( SLOVENIA )",
+    "name": "POP TV HD"
+  },
+  {
+    "group": "SLOVENSKI ( SLOVENIA )",
+    "name": "PoP TV SD"
+  },
+  {
+    "group": "SLOVENSKI ( SLOVENIA )",
+    "name": "POP BRIO"
+  },
+  {
+    "group": "SLOVENSKI ( SLOVENIA )",
+    "name": "POP KINO"
+  },
+  {
+    "group": "SLOVENSKI ( SLOVENIA )",
+    "name": "POP OTO"
+  },
+  {
+    "group": "SLOVENSKI ( SLOVENIA )",
+    "name": "TV Koper"
+  },
+  {
+    "group": "SLOVENSKI ( SLOVENIA )",
+    "name": "Cinemax Slo",
+    "raw_name": "Cinemax Slo "
+  },
+  {
+    "group": "SLOVENSKI ( SLOVENIA )",
+    "name": "Cinemax Slo 2"
+  },
+  {
+    "group": "SLOVENSKI ( SLOVENIA )",
+    "name": "eXodus TV"
+  },
+  {
+    "group": "SLOVENSKI ( SLOVENIA )",
+    "name": "Gold TV"
+  },
+  {
+    "group": "SLOVENSKI ( SLOVENIA )",
+    "name": "Veseljak TV"
+  },
+  {
+    "group": "SLOVENSKI ( SLOVENIA )",
+    "name": "Animal Planet Slo"
+  },
+  {
+    "group": "SLOVENSKI ( SLOVENIA )",
+    "name": "Home and Garden TV"
+  },
+  {
+    "group": "SLOVENSKI ( SLOVENIA )",
+    "name": "Sport TV1 SLO"
+  },
+  {
+    "group": "SLOVENSKI ( SLOVENIA )",
+    "name": "Sport TV2 SLO"
+  },
+  {
+    "group": "SLOVENSKI ( SLOVENIA )",
+    "name": "Sport TV3 Slo"
+  },
+  {
+    "group": "SLOVENSKI ( SLOVENIA )",
+    "name": "Sport Klub 1 SLO"
+  },
+  {
+    "group": "SLOVENSKI ( SLOVENIA )",
+    "name": "Sport Klub 2 SLO"
+  },
+  {
+    "group": "SLOVENSKI ( SLOVENIA )",
+    "name": "Sport Klub 3 Slo"
+  },
+  {
+    "group": "MAKEDONSKI ( MACEDONIA )",
+    "name": "MRT1"
+  },
+  {
+    "group": "MAKEDONSKI ( MACEDONIA )",
+    "name": "MRT 3"
+  },
+  {
+    "group": "MAKEDONSKI ( MACEDONIA )",
+    "name": "MRT 4"
+  },
+  {
+    "group": "MAKEDONSKI ( MACEDONIA )",
+    "name": "MRT 5"
+  },
+  {
+    "group": "MAKEDONSKI ( MACEDONIA )",
+    "name": "MRT3-Sobranje"
+  },
+  {
+    "group": "MAKEDONSKI ( MACEDONIA )",
+    "name": "Sitel"
+  },
+  {
+    "group": "MAKEDONSKI ( MACEDONIA )",
+    "name": "Kanal 5 mk"
+  },
+  {
+    "group": "MAKEDONSKI ( MACEDONIA )",
+    "name": "Telma"
+  },
+  {
+    "group": "MAKEDONSKI ( MACEDONIA )",
+    "name": "Alfa TV"
+  },
+  {
+    "group": "MAKEDONSKI ( MACEDONIA )",
+    "name": "24 Vesti"
+  },
+  {
+    "group": "MAKEDONSKI ( MACEDONIA )",
+    "name": "Arena M1 Premium (mk)"
+  },
+  {
+    "group": "MAKEDONSKI ( MACEDONIA )",
+    "name": "Arena M2 Premium (mk)"
+  },
+  {
+    "group": "MAKEDONSKI ( MACEDONIA )",
+    "name": "Arena M3 Premium (mk)"
+  },
+  {
+    "group": "MAKEDONSKI ( MACEDONIA )",
+    "name": "Spektra TV"
+  },
+  {
+    "group": "MAKEDONSKI ( MACEDONIA )",
+    "name": "TV Sonce"
+  },
+  {
+    "group": "MAKEDONSKI ( MACEDONIA )",
+    "name": "Nasa TV Mk"
+  },
+  {
+    "group": "MAKEDONSKI ( MACEDONIA )",
+    "name": "Sky Folk Mk"
+  },
+  {
+    "group": "CRNOGORSKI ( MONTENEGRO )",
+    "name": "RTV CG 1"
+  },
+  {
+    "group": "CRNOGORSKI ( MONTENEGRO )",
+    "name": "RTV CG 2"
+  },
+  {
+    "group": "CRNOGORSKI ( MONTENEGRO )",
+    "name": "RTV CG 3"
+  },
+  {
+    "group": "CRNOGORSKI ( MONTENEGRO )",
+    "name": "RTCG 1 HD *hevc*"
+  },
+  {
+    "group": "CRNOGORSKI ( MONTENEGRO )",
+    "name": "RTCG Sat"
+  },
+  {
+    "group": "CRNOGORSKI ( MONTENEGRO )",
+    "name": "Prva CG"
+  },
+  {
+    "group": "CRNOGORSKI ( MONTENEGRO )",
+    "name": "Gradska TV CG"
+  },
+  {
+    "group": "CRNOGORSKI ( MONTENEGRO )",
+    "name": "TV Nova M"
+  },
+  {
+    "group": "CRNOGORSKI ( MONTENEGRO )",
+    "name": "TV Vijesti"
+  },
+  {
+    "group": "CRNOGORSKI ( MONTENEGRO )",
+    "name": "Adria TV CG"
+  },
+  {
+    "group": "CRNOGORSKI ( MONTENEGRO )",
+    "name": "Pink Media M"
+  },
+  {
+    "group": "CRNOGORSKI ( MONTENEGRO )",
+    "name": "MNE Sport"
+  },
+  {
+    "group": "CRNOGORSKI ( MONTENEGRO )",
+    "name": "MNE Sport 2"
+  },
+  {
+    "group": "CRNOGORSKI ( MONTENEGRO )",
+    "name": "MNE Sport 3"
+  },
+  {
+    "group": "CRNOGORSKI ( MONTENEGRO )",
+    "name": "TV Budva HD"
+  },
+  {
+    "group": "CRNOGORSKI ( MONTENEGRO )",
+    "name": "RTV Niksic"
+  },
+  {
+    "group": "CRNOGORSKI ( MONTENEGRO )",
+    "name": "Herceg Novi TV"
+  },
+  {
+    "group": "CRNOGORSKI ( MONTENEGRO )",
+    "name": "WOW Montenegro"
+  },
+  {
+    "group": "CRNOGORSKI ( MONTENEGRO )",
+    "name": "Travel Montenegro"
+  },
+  {
+    "group": "CRNOGORSKI ( MONTENEGRO )",
+    "name": "HARIZMA ONLINE"
+  },
+  {
+    "group": "CRNOGORSKI ( MONTENEGRO )",
+    "name": "TV E HD"
+  },
+  {
+    "group": "CRNOGORSKI ( MONTENEGRO )",
+    "name": "Boin TV"
+  },
+  {
+    "group": "CRNOGORSKI ( MONTENEGRO )",
+    "name": "TV Srpska CG"
+  },
+  {
+    "group": "CRNOGORSKI ( MONTENEGRO )",
+    "name": "TV 777"
+  },
+  {
+    "group": "CRNOGORSKI ( MONTENEGRO )",
+    "name": "TV Pljevlja"
+  },
+  {
+    "group": "CRNOGORSKI ( MONTENEGRO )",
+    "name": "Rozaje TV"
+  },
+  {
+    "group": "CRNOGORSKI ( MONTENEGRO )",
+    "name": "Parlamentarni TV CG"
+  },
+  {
+    "group": "CRNOGORSKI ( MONTENEGRO )",
+    "name": "A plus TV"
+  },
+  {
+    "group": "CRNOGORSKI ( MONTENEGRO )",
+    "name": "Teuta"
+  },
+  {
+    "group": "CRNOGORSKI ( MONTENEGRO )",
+    "name": "Blagoslov TV"
+  },
+  {
+    "group": "SPORTSKI ( SPORT )",
+    "name": "Arena 1 Premium HD"
+  },
+  {
+    "group": "SPORTSKI ( SPORT )",
+    "name": "Arena 2 Premium HD"
+  },
+  {
+    "group": "SPORTSKI ( SPORT )",
+    "name": "Arena 3 Premium HD"
+  },
+  {
+    "group": "SPORTSKI ( SPORT )",
+    "name": "Arena 4 Premium HD"
+  },
+  {
+    "group": "SPORTSKI ( SPORT )",
+    "name": "Arena 5 Premium HD"
+  },
+  {
+    "group": "SPORTSKI ( SPORT )",
+    "name": "Arena Adrenalin HD"
+  },
+  {
+    "group": "SPORTSKI ( SPORT )",
+    "name": "Arena Tenis HD"
+  },
+  {
+    "group": "SPORTSKI ( SPORT )",
+    "name": "Arena Sport 1 HD"
+  },
+  {
+    "group": "SPORTSKI ( SPORT )",
+    "name": "Arena Sport 2 HD"
+  },
+  {
+    "group": "SPORTSKI ( SPORT )",
+    "name": "Arena Sport 3 HD"
+  },
+  {
+    "group": "SPORTSKI ( SPORT )",
+    "name": "Arena Sport 4 HD"
+  },
+  {
+    "group": "SPORTSKI ( SPORT )",
+    "name": "Arena Sport 5 HD"
+  },
+  {
+    "group": "SPORTSKI ( SPORT )",
+    "name": "Arena Sport 6 HD"
+  },
+  {
+    "group": "SPORTSKI ( SPORT )",
+    "name": "Arena Sport 7 HD"
+  },
+  {
+    "group": "SPORTSKI ( SPORT )",
+    "name": "Arena Sport 8 HD"
+  },
+  {
+    "group": "SPORTSKI ( SPORT )",
+    "name": "Arena Sport 9 HD"
+  },
+  {
+    "group": "SPORTSKI ( SPORT )",
+    "name": "Arena Sport 10 HD"
+  },
+  {
+    "group": "SPORTSKI ( SPORT )",
+    "name": "Arena Sport 1x2 HD"
+  },
+  {
+    "group": "SPORTSKI ( SPORT )",
+    "name": "Arena Sport 1 BiH"
+  },
+  {
+    "group": "SPORTSKI ( SPORT )",
+    "name": "Arena Sport 2 BiH"
+  },
+  {
+    "group": "SPORTSKI ( SPORT )",
+    "name": "Arena Sport 3 BiH"
+  },
+  {
+    "group": "SPORTSKI ( SPORT )",
+    "name": "Arena Sport 4 BiH"
+  },
+  {
+    "group": "SPORTSKI ( SPORT )",
+    "name": "My TV Liga BH"
+  },
+  {
+    "group": "SPORTSKI ( SPORT )",
+    "name": "Arena Sport Premium 1 Bih"
+  },
+  {
+    "group": "SPORTSKI ( SPORT )",
+    "name": "Arena Sport Premium 2 Bih"
+  },
+  {
+    "group": "SPORTSKI ( SPORT )",
+    "name": "Arena Sport Premium 3 Bih"
+  },
+  {
+    "group": "SPORTSKI ( SPORT )",
+    "name": "MAx Sport 1 HD"
+  },
+  {
+    "group": "SPORTSKI ( SPORT )",
+    "name": "Max Sport 1 FullHD *hevc*"
+  },
+  {
+    "group": "SPORTSKI ( SPORT )",
+    "name": "Max Sport 2 HD"
+  },
+  {
+    "group": "SPORTSKI ( SPORT )",
+    "name": "Max Sport 3 HD"
+  },
+  {
+    "group": "SPORTSKI ( SPORT )",
+    "name": "Hajduk TV"
+  },
+  {
+    "group": "SPORTSKI ( SPORT )",
+    "name": "Arena Sport 1 FullHD HR *hevc*"
+  },
+  {
+    "group": "SPORTSKI ( SPORT )",
+    "name": "Arena Sport HD 1 HR"
+  },
+  {
+    "group": "SPORTSKI ( SPORT )",
+    "name": "Arena Sport 2 FullHD HR *hevc*"
+  },
+  {
+    "group": "SPORTSKI ( SPORT )",
+    "name": "Arena Sport HD 2 HR"
+  },
+  {
+    "group": "SPORTSKI ( SPORT )",
+    "name": "Arena Sport 3 FullHD HR *hevc*"
+  },
+  {
+    "group": "SPORTSKI ( SPORT )",
+    "name": "Arena Sport HD 3 HR"
+  },
+  {
+    "group": "SPORTSKI ( SPORT )",
+    "name": "Arena Sport HD 4 HR"
+  },
+  {
+    "group": "SPORTSKI ( SPORT )",
+    "name": "Arena Sport HD 5 HR"
+  },
+  {
+    "group": "SPORTSKI ( SPORT )",
+    "name": "Arena Sport HD 6 HR"
+  },
+  {
+    "group": "SPORTSKI ( SPORT )",
+    "name": "Arena Sport HD 7 HR"
+  },
+  {
+    "group": "SPORTSKI ( SPORT )",
+    "name": "Arena Sport HD 8 HR"
+  },
+  {
+    "group": "SPORTSKI ( SPORT )",
+    "name": "Arena Sport HD 9 HR"
+  },
+  {
+    "group": "SPORTSKI ( SPORT )",
+    "name": "Arena Sport HD 10 HR"
+  },
+  {
+    "group": "SPORTSKI ( SPORT )",
+    "name": "Arena Fight"
+  },
+  {
+    "group": "SPORTSKI ( SPORT )",
+    "name": "Arena ESport"
+  },
+  {
+    "group": "SPORTSKI ( SPORT )",
+    "name": "Sport klub 1 HD HR"
+  },
+  {
+    "group": "SPORTSKI ( SPORT )",
+    "name": "Sport klub 2 HD HR"
+  },
+  {
+    "group": "SPORTSKI ( SPORT )",
+    "name": "Sport klub 3 HD HR"
+  },
+  {
+    "group": "SPORTSKI ( SPORT )",
+    "name": "Sport klub 4 HD HR"
+  },
+  {
+    "group": "SPORTSKI ( SPORT )",
+    "name": "Sport klub 5 HD HR"
+  },
+  {
+    "group": "SPORTSKI ( SPORT )",
+    "name": "Sport klub 6 HD HR"
+  },
+  {
+    "group": "SPORTSKI ( SPORT )",
+    "name": "Sport klub 7 HD HR"
+  },
+  {
+    "group": "SPORTSKI ( SPORT )",
+    "name": "Sport klub 8 HD HR"
+  },
+  {
+    "group": "SPORTSKI ( SPORT )",
+    "name": "Sport klub 9 HD HR"
+  },
+  {
+    "group": "SPORTSKI ( SPORT )",
+    "name": "Sport klub 10 HD HR"
+  },
+  {
+    "group": "SPORTSKI ( SPORT )",
+    "name": "Sport klub 11 HD HR"
+  },
+  {
+    "group": "SPORTSKI ( SPORT )",
+    "name": "Sport klub 12 HD HR"
+  },
+  {
+    "group": "SPORTSKI ( SPORT )",
+    "name": "Sport klub Fight HR"
+  },
+  {
+    "group": "SPORTSKI ( SPORT )",
+    "name": "Sport klub eSport HR"
+  },
+  {
+    "group": "SPORTSKI ( SPORT )",
+    "name": "Sport klub 4 SLO"
+  },
+  {
+    "group": "SPORTSKI ( SPORT )",
+    "name": "Sport klub 5 SLO"
+  },
+  {
+    "group": "SPORTSKI ( SPORT )",
+    "name": "Sport klub 6 SLO"
+  },
+  {
+    "group": "SPORTSKI ( SPORT )",
+    "name": "Eurosport 4k"
+  },
+  {
+    "group": "SPORTSKI ( SPORT )",
+    "name": "Eurosport 1 HD"
+  },
+  {
+    "group": "SPORTSKI ( SPORT )",
+    "name": "Eurosport 2"
+  },
+  {
+    "group": "SPORTSKI ( SPORT )",
+    "name": "ZVEZDA TV HD"
+  },
+  {
+    "group": "SPORTSKI ( SPORT )",
+    "name": "Sportska TV"
+  },
+  {
+    "group": "SPORTSKI ( SPORT )",
+    "name": "Zona Sport (cro)"
+  },
+  {
+    "group": "SPORTSKI ( SPORT )",
+    "name": "ESPN 1 NL"
+  },
+  {
+    "group": "SPORTSKI ( SPORT )",
+    "name": "ESPN 2 NL"
+  },
+  {
+    "group": "SPORTSKI ( SPORT )",
+    "name": "ESPN 3 NL"
+  },
+  {
+    "group": "SPORTSKI ( SPORT )",
+    "name": "ESPN 4 NL"
+  },
+  {
+    "group": "SPORTSKI ( SPORT )",
+    "name": "MMA BOX OCTAGON 1"
+  },
+  {
+    "group": "SPORTSKI ( SPORT )",
+    "name": "MMA BOX OCTAGON 2"
+  },
+  {
+    "group": "SPORTSKI ( SPORT )",
+    "name": "Sportdigital De"
+  },
+  {
+    "group": "SPORTSKI ( SPORT )",
+    "name": "Sport 1 De"
+  },
+  {
+    "group": "SPORTSKI ( SPORT )",
+    "name": "Sport 1 + De"
+  },
+  {
+    "group": "SPORTSKI ( SPORT )",
+    "name": "Auto Motor und Sport TV"
+  },
+  {
+    "group": "SPORTSKI ( SPORT )",
+    "name": "Eurosport1 de"
+  },
+  {
+    "group": "SPORTSKI ( SPORT )",
+    "name": "Eurosport 2 DE"
+  },
+  {
+    "group": "SPORTSKI ( SPORT )",
+    "name": "Sport Golf"
+  },
+  {
+    "group": "SPORTSKI ( SPORT )",
+    "name": "Sport Tennis"
+  },
+  {
+    "group": "SPORTSKI ( SPORT )",
+    "name": "Sport UK League"
+  },
+  {
+    "group": "SPORTSKI ( SPORT )",
+    "name": "Sport A 1"
+  },
+  {
+    "group": "SPORTSKI ( SPORT )",
+    "name": "Sport A 2"
+  },
+  {
+    "group": "SPORTSKI ( SPORT )",
+    "name": "Sport A 3"
+  },
+  {
+    "group": "SPORTSKI ( SPORT )",
+    "name": "Sport A 4"
+  },
+  {
+    "group": "SPORTSKI ( SPORT )",
+    "name": "Sport A 5"
+  },
+  {
+    "group": "SPORTSKI ( SPORT )",
+    "name": "Sport A 6"
+  },
+  {
+    "group": "SPORTSKI ( SPORT )",
+    "name": "Sport A 7"
+  },
+  {
+    "group": "SPORTSKI ( SPORT )",
+    "name": "ORF Sport plus HD"
+  },
+  {
+    "group": "SPORTSKI ( SPORT )",
+    "name": "Sport News"
+  },
+  {
+    "group": "SPORTSKI ( SPORT )",
+    "name": "Sport F1"
+  },
+  {
+    "group": "SPORTSKI ( SPORT )",
+    "name": "Sport Top"
+  },
+  {
+    "group": "SPORTSKI ( SPORT )",
+    "name": "Sport Mix"
+  },
+  {
+    "group": "SPORTSKI ( SPORT )",
+    "name": "Sport 1"
+  },
+  {
+    "group": "SPORTSKI ( SPORT )",
+    "name": "Sport 2"
+  },
+  {
+    "group": "SPORTSKI ( SPORT )",
+    "name": "Sport 3"
+  },
+  {
+    "group": "SPORTSKI ( SPORT )",
+    "name": "Sport 4"
+  },
+  {
+    "group": "SPORTSKI ( SPORT )",
+    "name": "Sport 5"
+  },
+  {
+    "group": "SPORTSKI ( SPORT )",
+    "name": "Sport 6"
+  },
+  {
+    "group": "SPORTSKI ( SPORT )",
+    "name": "Sport 7"
+  },
+  {
+    "group": "SPORTSKI ( SPORT )",
+    "name": "Sport 8"
+  },
+  {
+    "group": "SPORTSKI ( SPORT )",
+    "name": "Sport 9"
+  },
+  {
+    "group": "SPORTSKI ( SPORT )",
+    "name": "Sport 10"
+  },
+  {
+    "group": "SPORTSKI ( SPORT )",
+    "name": "Sport B"
+  },
+  {
+    "group": "SPORTSKI ( SPORT )",
+    "name": "Sport B."
+  },
+  {
+    "group": "SPORTSKI ( SPORT )",
+    "name": "Sport B 1"
+  },
+  {
+    "group": "SPORTSKI ( SPORT )",
+    "name": "Sport B 2"
+  },
+  {
+    "group": "SPORTSKI ( SPORT )",
+    "name": "Sport B 3"
+  },
+  {
+    "group": "SPORTSKI ( SPORT )",
+    "name": "Sport B 4"
+  },
+  {
+    "group": "SPORTSKI ( SPORT )",
+    "name": "Sport B 5"
+  },
+  {
+    "group": "SPORTSKI ( SPORT )",
+    "name": "Sport B 6"
+  },
+  {
+    "group": "SPORTSKI ( SPORT )",
+    "name": "Sport B 7"
+  },
+  {
+    "group": "SPORTSKI ( SPORT )",
+    "name": "Sport B 8"
+  },
+  {
+    "group": "SPORTSKI ( SPORT )",
+    "name": "Sport B 9"
+  },
+  {
+    "group": "SPORTSKI ( SPORT )",
+    "name": "Sport B 10"
+  },
+  {
+    "group": "SPORTSKI ( SPORT )",
+    "name": "Fight Network"
+  },
+  {
+    "group": "SPORTSKI ( SPORT )",
+    "name": "UFC-Boxing Channel"
+  },
+  {
+    "group": "SPORTSKI ( SPORT )",
+    "name": "DIGI Sport 1 HD"
+  },
+  {
+    "group": "SPORTSKI ( SPORT )",
+    "name": "DIGI Sport 2 HD"
+  },
+  {
+    "group": "SPORTSKI ( SPORT )",
+    "name": "DIGI Sport 3"
+  },
+  {
+    "group": "SPORTSKI ( SPORT )",
+    "name": "LOOKSport RO"
+  },
+  {
+    "group": "INTER. ( BEZ GARANCIJE )",
+    "name": "Viasat: Football (swe)"
+  },
+  {
+    "group": "INTER. ( BEZ GARANCIJE )",
+    "name": "beIN sport HD 1"
+  },
+  {
+    "group": "INTER. ( BEZ GARANCIJE )",
+    "name": "beIN sport HD 2"
+  },
+  {
+    "group": "INTER. ( BEZ GARANCIJE )",
+    "name": "BeIN Sport 3"
+  },
+  {
+    "group": "SPORTSKI ( SPORT )",
+    "name": "SOS Kanal"
+  },
+  {
+    "group": "SPORTSKI ( SPORT )",
+    "name": "Art Fit"
+  },
+  {
+    "group": "SPORTSKI UZIVO (SPORT LIVE)",
+    "name": "M 1"
+  },
+  {
+    "group": "SPORTSKI UZIVO (SPORT LIVE)",
+    "name": "M 2"
+  },
+  {
+    "group": "SPORTSKI UZIVO (SPORT LIVE)",
+    "name": "M 3"
+  },
+  {
+    "group": "SPORTSKI UZIVO (SPORT LIVE)",
+    "name": "M 4"
+  },
+  {
+    "group": "SPORTSKI UZIVO (SPORT LIVE)",
+    "name": "M 5"
+  },
+  {
+    "group": "SPORTSKI UZIVO (SPORT LIVE)",
+    "name": "M 6"
+  },
+  {
+    "group": "SPORTSKI UZIVO (SPORT LIVE)",
+    "name": "M 7"
+  },
+  {
+    "group": "SPORTSKI UZIVO (SPORT LIVE)",
+    "name": "M 8"
+  },
+  {
+    "group": "SPORTSKI UZIVO (SPORT LIVE)",
+    "name": "M 9"
+  },
+  {
+    "group": "SPORTSKI UZIVO (SPORT LIVE)",
+    "name": "M 10"
+  },
+  {
+    "group": "SPORTSKI UZIVO (SPORT LIVE)",
+    "name": "M 11"
+  },
+  {
+    "group": "SPORTSKI UZIVO (SPORT LIVE)",
+    "name": "M 12"
+  },
+  {
+    "group": "SPORTSKI UZIVO (SPORT LIVE)",
+    "name": "M 13"
+  },
+  {
+    "group": "SPORTSKI UZIVO (SPORT LIVE)",
+    "name": "M 14"
+  },
+  {
+    "group": "SPORTSKI UZIVO (SPORT LIVE)",
+    "name": "M 15"
+  },
+  {
+    "group": "SPORTSKI UZIVO (SPORT LIVE)",
+    "name": "M 16"
+  },
+  {
+    "group": "SPORTSKI UZIVO (SPORT LIVE)",
+    "name": "M 17"
+  },
+  {
+    "group": "SPORTSKI UZIVO (SPORT LIVE)",
+    "name": "M 18"
+  },
+  {
+    "group": "FILM I SERIJE ( MOVIE SERIE )",
+    "name": "Max 1"
+  },
+  {
+    "group": "FILM I SERIJE ( MOVIE SERIE )",
+    "name": "Max 2"
+  },
+  {
+    "group": "FILM I SERIJE ( MOVIE SERIE )",
+    "name": "MAX Mix HD"
+  },
+  {
+    "group": "FILM I SERIJE ( MOVIE SERIE )",
+    "name": "MAX HD 1 premium"
+  },
+  {
+    "group": "FILM I SERIJE ( MOVIE SERIE )",
+    "name": "MAX HD 2 premium"
+  },
+  {
+    "group": "FILM I SERIJE ( MOVIE SERIE )",
+    "name": "Max Action"
+  },
+  {
+    "group": "FILM I SERIJE ( MOVIE SERIE )",
+    "name": "Max Comedy"
+  },
+  {
+    "group": "FILM I SERIJE ( MOVIE SERIE )",
+    "name": "Max Oldies"
+  },
+  {
+    "group": "FILM I SERIJE ( MOVIE SERIE )",
+    "name": "Max Adventure"
+  },
+  {
+    "group": "FILM I SERIJE ( MOVIE SERIE )",
+    "name": "Max PluS"
+  },
+  {
+    "group": "FILM I SERIJE ( MOVIE SERIE )",
+    "name": "Max HorroR"
+  },
+  {
+    "group": "FILM I SERIJE ( MOVIE SERIE )",
+    "name": "Max SciFi"
+  },
+  {
+    "group": "FILM I SERIJE ( MOVIE SERIE )",
+    "name": "Max Serije"
+  },
+  {
+    "group": "FILM I SERIJE ( MOVIE SERIE )",
+    "name": "Max oldies Series"
+  },
+  {
+    "group": "FILM I SERIJE ( MOVIE SERIE )",
+    "name": "ExYu Serijski"
+  },
+  {
+    "group": "FILM I SERIJE ( MOVIE SERIE )",
+    "name": "ExYU Film"
+  },
+  {
+    "group": "FILM I SERIJE ( MOVIE SERIE )",
+    "name": "Top YU Film"
+  },
+  {
+    "group": "FILM I SERIJE ( MOVIE SERIE )",
+    "name": "YuRoMAX"
+  },
+  {
+    "group": "FILM I SERIJE ( MOVIE SERIE )",
+    "name": "Max SELECT UHD"
+  },
+  {
+    "group": "FILM I SERIJE ( MOVIE SERIE )",
+    "name": "Max SELECT UHD 2"
+  },
+  {
+    "group": "FILM I SERIJE ( MOVIE SERIE )",
+    "name": "Max SELECT 1"
+  },
+  {
+    "group": "FILM I SERIJE ( MOVIE SERIE )",
+    "name": "Max SELECT 2"
+  },
+  {
+    "group": "FILM I SERIJE ( MOVIE SERIE )",
+    "name": "Max SELECT 3"
+  },
+  {
+    "group": "FILM I SERIJE ( MOVIE SERIE )",
+    "name": "Max SELECT 4"
+  },
+  {
+    "group": "FILM I SERIJE ( MOVIE SERIE )",
+    "name": "Max SELECT 5"
+  },
+  {
+    "group": "FILM I SERIJE ( MOVIE SERIE )",
+    "name": "Max SELECT 6"
+  },
+  {
+    "group": "FILM I SERIJE ( MOVIE SERIE )",
+    "name": "Max SELECT 7"
+  },
+  {
+    "group": "FILM I SERIJE ( MOVIE SERIE )",
+    "name": "MiX Movie 1 HD"
+  },
+  {
+    "group": "FILM I SERIJE ( MOVIE SERIE )",
+    "name": "MiX Movie 2 HD"
+  },
+  {
+    "group": "FILM I SERIJE ( MOVIE SERIE )",
+    "name": "MiX Movie 3 HD"
+  },
+  {
+    "group": "FILM I SERIJE ( MOVIE SERIE )",
+    "name": "Mix Movies Western"
+  },
+  {
+    "group": "FILM I SERIJE ( MOVIE SERIE )",
+    "name": "MiX Movie Romance"
+  },
+  {
+    "group": "FILM I SERIJE ( MOVIE SERIE )",
+    "name": "MiX Hits Movies"
+  },
+  {
+    "group": "FILM I SERIJE ( MOVIE SERIE )",
+    "name": "Diva TV"
+  },
+  {
+    "group": "FILM I SERIJE ( MOVIE SERIE )",
+    "name": "Epic Drama"
+  },
+  {
+    "group": "FILM I SERIJE ( MOVIE SERIE )",
+    "name": "Dizi"
+  },
+  {
+    "group": "FILM I SERIJE ( MOVIE SERIE )",
+    "name": "EuroCinema 1 HD"
+  },
+  {
+    "group": "FILM I SERIJE ( MOVIE SERIE )",
+    "name": "EuroCinema 2 HD"
+  },
+  {
+    "group": "FILM I SERIJE ( MOVIE SERIE )",
+    "name": "EuroCinema 3 HD"
+  },
+  {
+    "group": "FILM I SERIJE ( MOVIE SERIE )",
+    "name": "EuroCinema 4 HD"
+  },
+  {
+    "group": "FILM I SERIJE ( MOVIE SERIE )",
+    "name": "FilmBox Premium HD"
+  },
+  {
+    "group": "FILM I SERIJE ( MOVIE SERIE )",
+    "name": "FilmBox Extra HD"
+  },
+  {
+    "group": "FILM I SERIJE ( MOVIE SERIE )",
+    "name": "Filmbox Arthouse"
+  },
+  {
+    "group": "FILM I SERIJE ( MOVIE SERIE )",
+    "name": "TV 1000"
+  },
+  {
+    "group": "FILM I SERIJE ( MOVIE SERIE )",
+    "name": "Nova Serije"
+  },
+  {
+    "group": "FILM I SERIJE ( MOVIE SERIE )",
+    "name": "Nova Cinema hr"
+  },
+  {
+    "group": "FILM I SERIJE ( MOVIE SERIE )",
+    "name": "Super Star TV"
+  },
+  {
+    "group": "FILM I SERIJE ( MOVIE SERIE )",
+    "name": "Super Star 2 TV"
+  },
+  {
+    "group": "FILM I SERIJE ( MOVIE SERIE )",
+    "name": "Super Star 3 TV"
+  },
+  {
+    "group": "FILM I SERIJE ( MOVIE SERIE )",
+    "name": "HBO Adria"
+  },
+  {
+    "group": "FILM I SERIJE ( MOVIE SERIE )",
+    "name": "HBO 2"
+  },
+  {
+    "group": "FILM I SERIJE ( MOVIE SERIE )",
+    "name": "HBO 3"
+  },
+  {
+    "group": "FILM I SERIJE ( MOVIE SERIE )",
+    "name": "Cinemax"
+  },
+  {
+    "group": "FILM I SERIJE ( MOVIE SERIE )",
+    "name": "Cinemax 2"
+  },
+  {
+    "group": "FILM I SERIJE ( MOVIE SERIE )",
+    "name": "Cinestar Premiere 1"
+  },
+  {
+    "group": "FILM I SERIJE ( MOVIE SERIE )",
+    "name": "Cinestar Premiere 2"
+  },
+  {
+    "group": "FILM I SERIJE ( MOVIE SERIE )",
+    "name": "CineStar TV"
+  },
+  {
+    "group": "FILM I SERIJE ( MOVIE SERIE )",
+    "name": "Cinestar Fantasy"
+  },
+  {
+    "group": "FILM I SERIJE ( MOVIE SERIE )",
+    "name": "Cinestar Action"
+  },
+  {
+    "group": "FILM I SERIJE ( MOVIE SERIE )",
+    "name": "Kino TV"
+  },
+  {
+    "group": "FILM I SERIJE ( MOVIE SERIE )",
+    "name": "Star Channel"
+  },
+  {
+    "group": "FILM I SERIJE ( MOVIE SERIE )",
+    "name": "STAR Life"
+  },
+  {
+    "group": "FILM I SERIJE ( MOVIE SERIE )",
+    "name": "STAR Crime"
+  },
+  {
+    "group": "FILM I SERIJE ( MOVIE SERIE )",
+    "name": "STAR Movies"
+  },
+  {
+    "group": "FILM I SERIJE ( MOVIE SERIE )",
+    "name": "Pickbox TV"
+  },
+  {
+    "group": "FILM I SERIJE ( MOVIE SERIE )",
+    "name": "M1 Film"
+  },
+  {
+    "group": "FILM I SERIJE ( MOVIE SERIE )",
+    "name": "M1 Gold"
+  },
+  {
+    "group": "FILM I SERIJE ( MOVIE SERIE )",
+    "name": "AXN"
+  },
+  {
+    "group": "FILM I SERIJE ( MOVIE SERIE )",
+    "name": "AMC"
+  },
+  {
+    "group": "FILM I SERIJE ( MOVIE SERIE )",
+    "name": "SciFi"
+  },
+  {
+    "group": "FILM I SERIJE ( MOVIE SERIE )",
+    "name": "Cinemania (rs)"
+  },
+  {
+    "group": "DOKU. ( DOCUMENTARY )",
+    "name": "max Living"
+  },
+  {
+    "group": "DOKU. ( DOCUMENTARY )",
+    "name": "max Zabava"
+  },
+  {
+    "group": "DOKU. ( DOCUMENTARY )",
+    "name": "max Dokus"
+  },
+  {
+    "group": "DOKU. ( DOCUMENTARY )",
+    "name": "Travel SERBIA"
+  },
+  {
+    "group": "DOKU. ( DOCUMENTARY )",
+    "name": "HGTV"
+  },
+  {
+    "group": "DOKU. ( DOCUMENTARY )",
+    "name": "Discovery"
+  },
+  {
+    "group": "DOKU. ( DOCUMENTARY )",
+    "name": "Discovery ID"
+  },
+  {
+    "group": "DOKU. ( DOCUMENTARY )",
+    "name": "Crime & Investigation"
+  },
+  {
+    "group": "DOKU. ( DOCUMENTARY )",
+    "name": "History Channel HD"
+  },
+  {
+    "group": "DOKU. ( DOCUMENTARY )",
+    "name": "History 2"
+  },
+  {
+    "group": "DOKU. ( DOCUMENTARY )",
+    "name": "Viasat History"
+  },
+  {
+    "group": "DOKU. ( DOCUMENTARY )",
+    "name": "National Geographic"
+  },
+  {
+    "group": "DOKU. ( DOCUMENTARY )",
+    "name": "NatGeo Wild"
+  },
+  {
+    "group": "DOKU. ( DOCUMENTARY )",
+    "name": "Animal Planet"
+  },
+  {
+    "group": "DOKU. ( DOCUMENTARY )",
+    "name": "BBC Earth"
+  },
+  {
+    "group": "DOKU. ( DOCUMENTARY )",
+    "name": "Viasat Nature"
+  },
+  {
+    "group": "DOKU. ( DOCUMENTARY )",
+    "name": "Viasat Explorer"
+  },
+  {
+    "group": "DOKU. ( DOCUMENTARY )",
+    "name": "Docubox HD"
+  },
+  {
+    "group": "DOKU. ( DOCUMENTARY )",
+    "name": "Doku TV"
+  },
+  {
+    "group": "DOKU. ( DOCUMENTARY )",
+    "name": "TLC"
+  },
+  {
+    "group": "DOKU. ( DOCUMENTARY )",
+    "name": "Balkan Trip"
+  },
+  {
+    "group": "DOKU. ( DOCUMENTARY )",
+    "name": "Agro TV"
+  },
+  {
+    "group": "DOKU. ( DOCUMENTARY )",
+    "name": "24 Kitchen"
+  },
+  {
+    "group": "DOKU. ( DOCUMENTARY )",
+    "name": "Kitchen"
+  },
+  {
+    "group": "DOKU. ( DOCUMENTARY )",
+    "name": "E! Entertainment TV"
+  },
+  {
+    "group": "DOKU. ( DOCUMENTARY )",
+    "name": "Fashion TV"
+  },
+  {
+    "group": "DOKU. ( DOCUMENTARY )",
+    "name": "Travel"
+  },
+  {
+    "group": "DOKU. ( DOCUMENTARY )",
+    "name": "Luxe TV"
+  },
+  {
+    "group": "DOKU. ( DOCUMENTARY )",
+    "name": "Lov i Ribolov"
+  },
+  {
+    "group": "DOKU. ( DOCUMENTARY )",
+    "name": "kanal lov"
+  },
+  {
+    "group": "DOKU. ( DOCUMENTARY )",
+    "name": "Fishing and Hunting"
+  },
+  {
+    "group": "DOKU. ( DOCUMENTARY )",
+    "name": "Fishing TV"
+  },
+  {
+    "group": "PINK MEDIA ( PINK SERBIA )",
+    "name": "PINK TV ."
+  },
+  {
+    "group": "PINK MEDIA ( PINK SERBIA )",
+    "name": "Pink Zadruga 1   hls"
+  },
+  {
+    "group": "PINK MEDIA ( PINK SERBIA )",
+    "name": "Pink Zadruga 2"
+  },
+  {
+    "group": "PINK MEDIA ( PINK SERBIA )",
+    "name": "Pink Zadruga 3"
+  },
+  {
+    "group": "PINK MEDIA ( PINK SERBIA )",
+    "name": "Pink Zadruga 4"
+  },
+  {
+    "group": "PINK MEDIA ( PINK SERBIA )",
+    "name": "Narodna TV HD"
+  },
+  {
+    "group": "PINK MEDIA ( PINK SERBIA )",
+    "name": "Pink 2 RED"
+  },
+  {
+    "group": "PINK MEDIA ( PINK SERBIA )",
+    "name": "Pink VESTI"
+  },
+  {
+    "group": "PINK MEDIA ( PINK SERBIA )",
+    "name": "Pink Plus"
+  },
+  {
+    "group": "PINK MEDIA ( PINK SERBIA )",
+    "name": "Pink Extra"
+  },
+  {
+    "group": "PINK MEDIA ( PINK SERBIA )",
+    "name": "Pink World"
+  },
+  {
+    "group": "PINK MEDIA ( PINK SERBIA )",
+    "name": "Pink Premium"
+  },
+  {
+    "group": "PINK MEDIA ( PINK SERBIA )",
+    "name": "Pink Movies"
+  },
+  {
+    "group": "PINK MEDIA ( PINK SERBIA )",
+    "name": "Pink Film"
+  },
+  {
+    "group": "PINK MEDIA ( PINK SERBIA )",
+    "name": "Pink Comedy"
+  },
+  {
+    "group": "PINK MEDIA ( PINK SERBIA )",
+    "name": "Pink Family"
+  },
+  {
+    "group": "PINK MEDIA ( PINK SERBIA )",
+    "name": "Pink crime  mistery"
+  },
+  {
+    "group": "PINK MEDIA ( PINK SERBIA )",
+    "name": "Pink Action"
+  },
+  {
+    "group": "PINK MEDIA ( PINK SERBIA )",
+    "name": "Pink THRILLER"
+  },
+  {
+    "group": "PINK MEDIA ( PINK SERBIA )",
+    "name": "Pink romance"
+  },
+  {
+    "group": "PINK MEDIA ( PINK SERBIA )",
+    "name": "Pink Sci-Fi Fantasy"
+  },
+  {
+    "group": "PINK MEDIA ( PINK SERBIA )",
+    "name": "Pink World Cinema"
+  },
+  {
+    "group": "PINK MEDIA ( PINK SERBIA )",
+    "name": "Pink Serije"
+  },
+  {
+    "group": "PINK MEDIA ( PINK SERBIA )",
+    "name": "Pink Pedia"
+  },
+  {
+    "group": "PINK MEDIA ( PINK SERBIA )",
+    "name": "Pink Western"
+  },
+  {
+    "group": "PINK MEDIA ( PINK SERBIA )",
+    "name": "Pink Classic"
+  },
+  {
+    "group": "PINK MEDIA ( PINK SERBIA )",
+    "name": "Pink Horror"
+  },
+  {
+    "group": "PINK MEDIA ( PINK SERBIA )",
+    "name": "Pink Soap"
+  },
+  {
+    "group": "PINK MEDIA ( PINK SERBIA )",
+    "name": "Pink Reality"
+  },
+  {
+    "group": "PINK MEDIA ( PINK SERBIA )",
+    "name": "Pink Style"
+  },
+  {
+    "group": "PINK MEDIA ( PINK SERBIA )",
+    "name": "Pink Lol"
+  },
+  {
+    "group": "PINK MEDIA ( PINK SERBIA )",
+    "name": "Pink Zabava"
+  },
+  {
+    "group": "PINK MEDIA ( PINK SERBIA )",
+    "name": "Pink Ha ha"
+  },
+  {
+    "group": "PINK MEDIA ( PINK SERBIA )",
+    "name": "Pink Kuvar"
+  },
+  {
+    "group": "PINK MEDIA ( PINK SERBIA )",
+    "name": "Pink Fashion"
+  },
+  {
+    "group": "PINK MEDIA ( PINK SERBIA )",
+    "name": "Pink Show"
+  },
+  {
+    "group": "PINK MEDIA ( PINK SERBIA )",
+    "name": "Pink Super Kids"
+  },
+  {
+    "group": "PINK MEDIA ( PINK SERBIA )",
+    "name": "Pink Music"
+  },
+  {
+    "group": "PINK MEDIA ( PINK SERBIA )",
+    "name": "Pink Music 2"
+  },
+  {
+    "group": "PINK MEDIA ( PINK SERBIA )",
+    "name": "Pink Rock n Roll"
+  },
+  {
+    "group": "PINK MEDIA ( PINK SERBIA )",
+    "name": "Pink hits"
+  },
+  {
+    "group": "PINK MEDIA ( PINK SERBIA )",
+    "name": "Pink hits 2"
+  },
+  {
+    "group": "PINK MEDIA ( PINK SERBIA )",
+    "name": "Pink Folk 1"
+  },
+  {
+    "group": "PINK MEDIA ( PINK SERBIA )",
+    "name": "Pink Folk 2"
+  },
+  {
+    "group": "MUZICKI ( MUSIC )",
+    "name": "Folk Muzika"
+  },
+  {
+    "group": "MUZICKI ( MUSIC )",
+    "name": "Grand TV"
+  },
+  {
+    "group": "MUZICKI ( MUSIC )",
+    "name": "Grand TV 2"
+  },
+  {
+    "group": "MUZICKI ( MUSIC )",
+    "name": "Uzivo Teka"
+  },
+  {
+    "group": "MUZICKI ( MUSIC )",
+    "name": "ToxiC Music TV"
+  },
+  {
+    "group": "MUZICKI ( MUSIC )",
+    "name": "IDJTV"
+  },
+  {
+    "group": "MUZICKI ( MUSIC )",
+    "name": "BN Music"
+  },
+  {
+    "group": "MUZICKI ( MUSIC )",
+    "name": "DM Sat"
+  },
+  {
+    "group": "MUZICKI ( MUSIC )",
+    "name": "LinkTV"
+  },
+  {
+    "group": "MUZICKI ( MUSIC )",
+    "name": "Boem Televizija"
+  },
+  {
+    "group": "MUZICKI ( MUSIC )",
+    "name": "Kafansko vece"
+  },
+  {
+    "group": "MUZICKI ( MUSIC )",
+    "name": "KCN 2"
+  },
+  {
+    "group": "MUZICKI ( MUSIC )",
+    "name": "Extra TV"
+  },
+  {
+    "group": "MUZICKI ( MUSIC )",
+    "name": "Svet Plus"
+  },
+  {
+    "group": "MUZICKI ( MUSIC )",
+    "name": "OTV Valentino"
+  },
+  {
+    "group": "MUZICKI ( MUSIC )",
+    "name": "TV LoveBox"
+  },
+  {
+    "group": "MUZICKI ( MUSIC )",
+    "name": "Sevdah TV"
+  },
+  {
+    "group": "MUZICKI ( MUSIC )",
+    "name": "Bujrum TV"
+  },
+  {
+    "group": "MUZICKI ( MUSIC )",
+    "name": "Folk Box"
+  },
+  {
+    "group": "MUZICKI ( MUSIC )",
+    "name": "Folk Toxic"
+  },
+  {
+    "group": "MUZICKI ( MUSIC )",
+    "name": "DiskoS TV"
+  },
+  {
+    "group": "MUZICKI ( MUSIC )",
+    "name": "Izvorna TV"
+  },
+  {
+    "group": "MUZICKI ( MUSIC )",
+    "name": "Yu planet radio"
+  },
+  {
+    "group": "MUZICKI ( MUSIC )",
+    "name": "Duga TV"
+  },
+  {
+    "group": "MUZICKI ( MUSIC )",
+    "name": "Roma TV"
+  },
+  {
+    "group": "MUZICKI ( MUSIC )",
+    "name": "Balkan Music"
+  },
+  {
+    "group": "MUZICKI ( MUSIC )",
+    "name": "Dankos TV"
+  },
+  {
+    "group": "MUZICKI ( MUSIC )",
+    "name": "Balkanika"
+  },
+  {
+    "group": "MUZICKI ( MUSIC )",
+    "name": "ProTV TG"
+  },
+  {
+    "group": "MUZICKI ( MUSIC )",
+    "name": "Posavina TV"
+  },
+  {
+    "group": "MUZICKI ( MUSIC )",
+    "name": "CMC"
+  },
+  {
+    "group": "MUZICKI ( MUSIC )",
+    "name": "Jugoton"
+  },
+  {
+    "group": "MUZICKI ( MUSIC )",
+    "name": "Pink Roll"
+  },
+  {
+    "group": "MUZICKI ( MUSIC )",
+    "name": "Hit TV"
+  },
+  {
+    "group": "MUZICKI ( MUSIC )",
+    "name": "Max Mix Music"
+  },
+  {
+    "group": "DJECJI ( CHILDREN )",
+    "name": "Baby Maxi"
+  },
+  {
+    "group": "DJECJI ( CHILDREN )",
+    "name": "Baby MaX Eng"
+  },
+  {
+    "group": "DJECJI ( CHILDREN )",
+    "name": "KidsPLUS"
+  },
+  {
+    "group": "DJECJI ( CHILDREN )",
+    "name": "Baby TV"
+  },
+  {
+    "group": "DJECJI ( CHILDREN )",
+    "name": "Dexy TV"
+  },
+  {
+    "group": "DJECJI ( CHILDREN )",
+    "name": "Cartoon Network"
+  },
+  {
+    "group": "DJECJI ( CHILDREN )",
+    "name": "Art Crtani"
+  },
+  {
+    "group": "DJECJI ( CHILDREN )",
+    "name": "Kazbuka TV"
+  },
+  {
+    "group": "DJECJI ( CHILDREN )",
+    "name": "RTL Kockica"
+  },
+  {
+    "group": "DJECJI ( CHILDREN )",
+    "name": "Nickelodeon sr"
+  },
+  {
+    "group": "DJECJI ( CHILDREN )",
+    "name": "Nickelodeon hr"
+  },
+  {
+    "group": "DJECJI ( CHILDREN )",
+    "name": "Nick Junior sr"
+  },
+  {
+    "group": "DJECJI ( CHILDREN )",
+    "name": "Nick Junior hr"
+  },
+  {
+    "group": "DJECJI ( CHILDREN )",
+    "name": "Cartoonito"
+  },
+  {
+    "group": "DJECJI ( CHILDREN )",
+    "name": "Minimax"
+  },
+  {
+    "group": "DJECJI ( CHILDREN )",
+    "name": "Hitovci"
+  },
+  {
+    "group": "DJECJI ( CHILDREN )",
+    "name": "Tropik TV"
+  },
+  {
+    "group": "DJECJI ( CHILDREN )",
+    "name": "Artic Crtic"
+  },
+  {
+    "group": "DJECJI ( CHILDREN )",
+    "name": "Mont kIDS"
+  },
+  {
+    "group": "DJECJI ( CHILDREN )",
+    "name": "Disney Junior TV"
+  },
+  {
+    "group": "DJECJI ( CHILDREN )",
+    "name": "Mini Ultra TV"
+  },
+  {
+    "group": "DEUTSCHE   ( GERMANY )",
+    "name": "1nfo Kanal",
+    "raw_name": "1nfo Kanal "
+  },
+  {
+    "group": "DEUTSCHE   ( GERMANY )",
+    "name": "ORF 1 HD"
+  },
+  {
+    "group": "DEUTSCHE   ( GERMANY )",
+    "name": "ORF 2 HD"
+  },
+  {
+    "group": "DEUTSCHE   ( GERMANY )",
+    "name": "ORF 2 Wien"
+  },
+  {
+    "group": "DEUTSCHE   ( GERMANY )",
+    "name": "ORF 2 Burgenland"
+  },
+  {
+    "group": "DEUTSCHE   ( GERMANY )",
+    "name": "ORF 2 Oberosterreich"
+  },
+  {
+    "group": "DEUTSCHE   ( GERMANY )",
+    "name": "ORF 2 No"
+  },
+  {
+    "group": "DEUTSCHE   ( GERMANY )",
+    "name": "ORF 2 Salzburg"
+  },
+  {
+    "group": "DEUTSCHE   ( GERMANY )",
+    "name": "ORF 2 Steiermark"
+  },
+  {
+    "group": "DEUTSCHE   ( GERMANY )",
+    "name": "ORF 2 Tirol"
+  },
+  {
+    "group": "DEUTSCHE   ( GERMANY )",
+    "name": "ORF III HD"
+  },
+  {
+    "group": "DEUTSCHE   ( GERMANY )",
+    "name": "Oe24.TV"
+  },
+  {
+    "group": "DEUTSCHE   ( GERMANY )",
+    "name": "Canal+ Au"
+  },
+  {
+    "group": "DEUTSCHE   ( GERMANY )",
+    "name": "ATV HD"
+  },
+  {
+    "group": "DEUTSCHE   ( GERMANY )",
+    "name": "ATV 2"
+  },
+  {
+    "group": "DEUTSCHE   ( GERMANY )",
+    "name": "ServusTV HD"
+  },
+  {
+    "group": "DEUTSCHE   ( GERMANY )",
+    "name": "R9 Ostereich"
+  },
+  {
+    "group": "DEUTSCHE   ( GERMANY )",
+    "name": "puls24 Ostereich"
+  },
+  {
+    "group": "DEUTSCHE   ( GERMANY )",
+    "name": "Puls 4"
+  },
+  {
+    "group": "DEUTSCHE   ( GERMANY )",
+    "name": "Das Erste"
+  },
+  {
+    "group": "DEUTSCHE   ( GERMANY )",
+    "name": "Das Erste HD"
+  },
+  {
+    "group": "DEUTSCHE   ( GERMANY )",
+    "name": "ZDF"
+  },
+  {
+    "group": "DEUTSCHE   ( GERMANY )",
+    "name": "ZDF HD"
+  },
+  {
+    "group": "DEUTSCHE   ( GERMANY )",
+    "name": "Sat.1"
+  },
+  {
+    "group": "DEUTSCHE   ( GERMANY )",
+    "name": "Sat.1 HD"
+  },
+  {
+    "group": "DEUTSCHE   ( GERMANY )",
+    "name": "SAT.1 Gold"
+  },
+  {
+    "group": "DEUTSCHE   ( GERMANY )",
+    "name": "RTL DE"
+  },
+  {
+    "group": "DEUTSCHE   ( GERMANY )",
+    "name": "RTL De HD"
+  },
+  {
+    "group": "DEUTSCHE   ( GERMANY )",
+    "name": "RTLII DE"
+  },
+  {
+    "group": "DEUTSCHE   ( GERMANY )",
+    "name": "RTLII DE HD"
+  },
+  {
+    "group": "DEUTSCHE   ( GERMANY )",
+    "name": "ProSieben"
+  },
+  {
+    "group": "DEUTSCHE   ( GERMANY )",
+    "name": "ProSieben  HD"
+  },
+  {
+    "group": "DEUTSCHE   ( GERMANY )",
+    "name": "kabel eins"
+  },
+  {
+    "group": "DEUTSCHE   ( GERMANY )",
+    "name": "kabel eins HD"
+  },
+  {
+    "group": "DEUTSCHE   ( GERMANY )",
+    "name": "VOX"
+  },
+  {
+    "group": "DEUTSCHE   ( GERMANY )",
+    "name": "VOX HD"
+  },
+  {
+    "group": "DEUTSCHE   ( GERMANY )",
+    "name": "VOXup"
+  },
+  {
+    "group": "DEUTSCHE   ( GERMANY )",
+    "name": "Pro7 MAXX"
+  },
+  {
+    "group": "DEUTSCHE   ( GERMANY )",
+    "name": "ProSieben FUN HD"
+  },
+  {
+    "group": "DEUTSCHE   ( GERMANY )",
+    "name": "RTL UP De"
+  },
+  {
+    "group": "DEUTSCHE   ( GERMANY )",
+    "name": "Tele 5 HD De"
+  },
+  {
+    "group": "DEUTSCHE   ( GERMANY )",
+    "name": "SIXX HD"
+  },
+  {
+    "group": "DEUTSCHE   ( GERMANY )",
+    "name": "kabel eins classic"
+  },
+  {
+    "group": "DEUTSCHE   ( GERMANY )",
+    "name": "TLC De"
+  },
+  {
+    "group": "DEUTSCHE   ( GERMANY )",
+    "name": "SRF InFo"
+  },
+  {
+    "group": "DEUTSCHE   ( GERMANY )",
+    "name": "SRF 1 HD"
+  },
+  {
+    "group": "DEUTSCHE   ( GERMANY )",
+    "name": "SRF 2 HD"
+  },
+  {
+    "group": "DEUTSCHE   ( GERMANY )",
+    "name": "ZDF InFo"
+  },
+  {
+    "group": "DEUTSCHE   ( GERMANY )",
+    "name": "ZDF Neo"
+  },
+  {
+    "group": "DEUTSCHE   ( GERMANY )",
+    "name": "DMAX"
+  },
+  {
+    "group": "DEUTSCHE   ( GERMANY )",
+    "name": "Home und Garten TV"
+  },
+  {
+    "group": "DEUTSCHE   ( GERMANY )",
+    "name": "Spiegel Geschichte"
+  },
+  {
+    "group": "DEUTSCHE   ( GERMANY )",
+    "name": "Curiosity TV"
+  },
+  {
+    "group": "DEUTSCHE   ( GERMANY )",
+    "name": "Discovery DE"
+  },
+  {
+    "group": "DEUTSCHE   ( GERMANY )",
+    "name": "Nature HD"
+  },
+  {
+    "group": "DEUTSCHE   ( GERMANY )",
+    "name": "NatGeo Wild HD"
+  },
+  {
+    "group": "DEUTSCHE   ( GERMANY )",
+    "name": "National Geo DE"
+  },
+  {
+    "group": "DEUTSCHE   ( GERMANY )",
+    "name": "Documentaries HD"
+  },
+  {
+    "group": "DEUTSCHE   ( GERMANY )",
+    "name": "History HD"
+  },
+  {
+    "group": "DEUTSCHE   ( GERMANY )",
+    "name": "kabel eins Doku"
+  },
+  {
+    "group": "DEUTSCHE   ( GERMANY )",
+    "name": "n24 Doku TV"
+  },
+  {
+    "group": "DEUTSCHE   ( GERMANY )",
+    "name": "Crime&Investigation HD"
+  },
+  {
+    "group": "DEUTSCHE   ( GERMANY )",
+    "name": "Phoenix TV De"
+  },
+  {
+    "group": "DEUTSCHE   ( GERMANY )",
+    "name": "NTV"
+  },
+  {
+    "group": "DEUTSCHE   ( GERMANY )",
+    "name": "Welt De"
+  },
+  {
+    "group": "DEUTSCHE   ( GERMANY )",
+    "name": "ONE HD"
+  },
+  {
+    "group": "DEUTSCHE   ( GERMANY )",
+    "name": "tagesschau24 HD"
+  },
+  {
+    "group": "DEUTSCHE   ( GERMANY )",
+    "name": "ARD-alpha HD"
+  },
+  {
+    "group": "DEUTSCHE   ( GERMANY )",
+    "name": "3 Sat"
+  },
+  {
+    "group": "DEUTSCHE   ( GERMANY )",
+    "name": "WDR"
+  },
+  {
+    "group": "DEUTSCHE   ( GERMANY )",
+    "name": "BR Fernsehen Nord"
+  },
+  {
+    "group": "DEUTSCHE   ( GERMANY )",
+    "name": "BR Fernsehen Sud HD"
+  },
+  {
+    "group": "DEUTSCHE   ( GERMANY )",
+    "name": "hr-fernsehen HD"
+  },
+  {
+    "group": "DEUTSCHE   ( GERMANY )",
+    "name": "SWR TV"
+  },
+  {
+    "group": "DEUTSCHE   ( GERMANY )",
+    "name": "SR Fernsehen HD",
+    "raw_name": "SR Fernsehen HD "
+  },
+  {
+    "group": "DEUTSCHE   ( GERMANY )",
+    "name": "MDR Thuringen HD"
+  },
+  {
+    "group": "DEUTSCHE   ( GERMANY )",
+    "name": "MDR Sachsen"
+  },
+  {
+    "group": "DEUTSCHE   ( GERMANY )",
+    "name": "rbb Berlin HD"
+  },
+  {
+    "group": "DEUTSCHE   ( GERMANY )",
+    "name": "NDR Niedersachsen HD"
+  },
+  {
+    "group": "DEUTSCHE   ( GERMANY )",
+    "name": "NDR FS SH"
+  },
+  {
+    "group": "DEUTSCHE   ( GERMANY )",
+    "name": "Toggo"
+  },
+  {
+    "group": "DEUTSCHE   ( GERMANY )",
+    "name": "Nickelodeon De"
+  },
+  {
+    "group": "DEUTSCHE   ( GERMANY )",
+    "name": "Toggo Plus"
+  },
+  {
+    "group": "DEUTSCHE   ( GERMANY )",
+    "name": "KiKa"
+  },
+  {
+    "group": "DEUTSCHE   ( GERMANY )",
+    "name": "Nick Junior De"
+  },
+  {
+    "group": "DEUTSCHE   ( GERMANY )",
+    "name": "Cartoonito DE"
+  },
+  {
+    "group": "DEUTSCHE   ( GERMANY )",
+    "name": "Disney Channel HD"
+  },
+  {
+    "group": "DEUTSCHE   ( GERMANY )",
+    "name": "MaX Cartoon (DE)"
+  },
+  {
+    "group": "DEUTSCHE   ( GERMANY )",
+    "name": "Super RTL"
+  },
+  {
+    "group": "DEUTSCHE   ( GERMANY )",
+    "name": "Atlantic HD"
+  },
+  {
+    "group": "DEUTSCHE   ( GERMANY )",
+    "name": "Cinema HD"
+  },
+  {
+    "group": "DEUTSCHE   ( GERMANY )",
+    "name": "AXN White HD"
+  },
+  {
+    "group": "DEUTSCHE   ( GERMANY )",
+    "name": "Action DE"
+  },
+  {
+    "group": "DEUTSCHE   ( GERMANY )",
+    "name": "Cinema Thriller HD"
+  },
+  {
+    "group": "DEUTSCHE   ( GERMANY )",
+    "name": "Cinema Classics"
+  },
+  {
+    "group": "DEUTSCHE   ( GERMANY )",
+    "name": "Cinema Family De"
+  },
+  {
+    "group": "DEUTSCHE   ( GERMANY )",
+    "name": "Cinema Hightlights"
+  },
+  {
+    "group": "DEUTSCHE   ( GERMANY )",
+    "name": "STREET HD",
+    "raw_name": "STREET HD\t"
+  },
+  {
+    "group": "DEUTSCHE   ( GERMANY )",
+    "name": "Warner Serie HD"
+  },
+  {
+    "group": "DEUTSCHE   ( GERMANY )",
+    "name": "Warner Comedy"
+  },
+  {
+    "group": "DEUTSCHE   ( GERMANY )",
+    "name": "Comedy Central De"
+  },
+  {
+    "group": "DEUTSCHE   ( GERMANY )",
+    "name": "Universal Channel HD de"
+  },
+  {
+    "group": "DEUTSCHE   ( GERMANY )",
+    "name": "MaX Cinema (De)"
+  },
+  {
+    "group": "DEUTSCHE   ( GERMANY )",
+    "name": "MaX Komedie  (DE)"
+  },
+  {
+    "group": "DEUTSCHE   ( GERMANY )",
+    "name": "MaX Hits (DE)"
+  },
+  {
+    "group": "DEUTSCHE   ( GERMANY )",
+    "name": "MaX Action (DE)"
+  },
+  {
+    "group": "DEUTSCHE   ( GERMANY )",
+    "name": "MaX  Horror (DE)"
+  },
+  {
+    "group": "DEUTSCHE   ( GERMANY )",
+    "name": "MaX Krimi (De)"
+  },
+  {
+    "group": "DEUTSCHE   ( GERMANY )",
+    "name": "Kanal One HD"
+  },
+  {
+    "group": "DEUTSCHE   ( GERMANY )",
+    "name": "Syfy (De)"
+  },
+  {
+    "group": "DEUTSCHE   ( GERMANY )",
+    "name": "Warner TV Film"
+  },
+  {
+    "group": "DEUTSCHE   ( GERMANY )",
+    "name": "Kanal Krimi"
+  },
+  {
+    "group": "DEUTSCHE   ( GERMANY )",
+    "name": "Kinowelt TV HD"
+  },
+  {
+    "group": "DEUTSCHE   ( GERMANY )",
+    "name": "Heimat Kanal"
+  },
+  {
+    "group": "DEUTSCHE   ( GERMANY )",
+    "name": "RTL Passion De"
+  },
+  {
+    "group": "DEUTSCHE   ( GERMANY )",
+    "name": "RTL Crime DE"
+  },
+  {
+    "group": "DEUTSCHE   ( GERMANY )",
+    "name": "RTL Living de"
+  },
+  {
+    "group": "DEUTSCHE   ( GERMANY )",
+    "name": "NITRO."
+  },
+  {
+    "group": "DEUTSCHE   ( GERMANY )",
+    "name": "Romance TV  (DE)"
+  },
+  {
+    "group": "DEUTSCHE   ( GERMANY )",
+    "name": "Sat 1 Emotions"
+  },
+  {
+    "group": "DEUTSCHE   ( GERMANY )",
+    "name": "arte HD de"
+  },
+  {
+    "group": "DEUTSCHE   ( GERMANY )",
+    "name": "Deluxe Music De"
+  },
+  {
+    "group": "DEUTSCHE   ( GERMANY )",
+    "name": "Krone TV"
+  },
+  {
+    "group": "DEUTSCHE   ( GERMANY )",
+    "name": "Deutsches Musik Fernsehen"
+  },
+  {
+    "group": "DEUTSCHE   ( GERMANY )",
+    "name": "Bibel TV De"
+  },
+  {
+    "group": "ROMANIA ( ROMANIA )",
+    "name": "TVR 1"
+  },
+  {
+    "group": "ROMANIA ( ROMANIA )",
+    "name": "TVR 2"
+  },
+  {
+    "group": "ROMANIA ( ROMANIA )",
+    "name": "TVR 3"
+  },
+  {
+    "group": "ROMANIA ( ROMANIA )",
+    "name": "TVR Info (ro)"
+  },
+  {
+    "group": "ROMANIA ( ROMANIA )",
+    "name": "TVR Timisoara"
+  },
+  {
+    "group": "ROMANIA ( ROMANIA )",
+    "name": "National TV"
+  },
+  {
+    "group": "ROMANIA ( ROMANIA )",
+    "name": "Antena 1"
+  },
+  {
+    "group": "ROMANIA ( ROMANIA )",
+    "name": "Antena 3"
+  },
+  {
+    "group": "ROMANIA ( ROMANIA )",
+    "name": "Kanal D"
+  },
+  {
+    "group": "ROMANIA ( ROMANIA )",
+    "name": "Kanal D 2 (ro)"
+  },
+  {
+    "group": "ROMANIA ( ROMANIA )",
+    "name": "Victoria TV"
+  },
+  {
+    "group": "ROMANIA ( ROMANIA )",
+    "name": "B1 (ro)"
+  },
+  {
+    "group": "ROMANIA ( ROMANIA )",
+    "name": "Romania TV Int"
+  },
+  {
+    "group": "ROMANIA ( ROMANIA )",
+    "name": "National 24 Plus (ro)"
+  },
+  {
+    "group": "ROMANIA ( ROMANIA )",
+    "name": "Prima News (ro)"
+  },
+  {
+    "group": "ROMANIA ( ROMANIA )",
+    "name": "TVR Folclor (ro)"
+  },
+  {
+    "group": "ROMANIA ( ROMANIA )",
+    "name": "Digi 24 Timisoara"
+  },
+  {
+    "group": "ROMANIA ( ROMANIA )",
+    "name": "Realitatea plus"
+  },
+  {
+    "group": "ROMANIA ( ROMANIA )",
+    "name": "Pro TV"
+  },
+  {
+    "group": "ROMANIA ( ROMANIA )",
+    "name": "Pro Arena (ro)"
+  },
+  {
+    "group": "ROMANIA ( ROMANIA )",
+    "name": "Antena Star"
+  },
+  {
+    "group": "ROMANIA ( ROMANIA )",
+    "name": "Prima TV"
+  },
+  {
+    "group": "ROMANIA ( ROMANIA )",
+    "name": "Pro-X Sport"
+  },
+  {
+    "group": "ROMANIA ( ROMANIA )",
+    "name": "TLC Ro"
+  },
+  {
+    "group": "ROMANIA ( ROMANIA )",
+    "name": "TNT Ro"
+  },
+  {
+    "group": "ROMANIA ( ROMANIA )",
+    "name": "Diva TV Ro"
+  },
+  {
+    "group": "ROMANIA ( ROMANIA )",
+    "name": "Epic Drama (ro)"
+  },
+  {
+    "group": "ROMANIA ( ROMANIA )",
+    "name": "Acasa TV"
+  },
+  {
+    "group": "ROMANIA ( ROMANIA )",
+    "name": "Acasa Pro Gold"
+  },
+  {
+    "group": "ROMANIA ( ROMANIA )",
+    "name": "Happy RO"
+  },
+  {
+    "group": "ROMANIA ( ROMANIA )",
+    "name": "Columna TV"
+  },
+  {
+    "group": "ROMANIA ( ROMANIA )",
+    "name": "ProCinema"
+  },
+  {
+    "group": "ROMANIA ( ROMANIA )",
+    "name": "AMC (ro)"
+  },
+  {
+    "group": "ROMANIA ( ROMANIA )",
+    "name": "AXN (ro)"
+  },
+  {
+    "group": "ROMANIA ( ROMANIA )",
+    "name": "Cinemax 1 (ro)"
+  },
+  {
+    "group": "ROMANIA ( ROMANIA )",
+    "name": "Cinemax 2 (ro)"
+  },
+  {
+    "group": "ROMANIA ( ROMANIA )",
+    "name": "HBO 1 (ro)"
+  },
+  {
+    "group": "ROMANIA ( ROMANIA )",
+    "name": "HBO 2 (ro)"
+  },
+  {
+    "group": "ROMANIA ( ROMANIA )",
+    "name": "Viasat Kino (ro)"
+  },
+  {
+    "group": "ROMANIA ( ROMANIA )",
+    "name": "Comedy Central (ro)"
+  },
+  {
+    "group": "ROMANIA ( ROMANIA )",
+    "name": "Bollywood Ro"
+  },
+  {
+    "group": "ROMANIA ( ROMANIA )",
+    "name": "TV paprika"
+  },
+  {
+    "group": "ROMANIA ( ROMANIA )",
+    "name": "E! Entertainment Ro"
+  },
+  {
+    "group": "ROMANIA ( ROMANIA )",
+    "name": "Discovery Ro"
+  },
+  {
+    "group": "ROMANIA ( ROMANIA )",
+    "name": "National Geographic Ro"
+  },
+  {
+    "group": "ROMANIA ( ROMANIA )",
+    "name": "Nat Geo Wild Ro"
+  },
+  {
+    "group": "ROMANIA ( ROMANIA )",
+    "name": "DIGI ANIMAL WORLD"
+  },
+  {
+    "group": "ROMANIA ( ROMANIA )",
+    "name": "Viasat History (ro)"
+  },
+  {
+    "group": "ROMANIA ( ROMANIA )",
+    "name": "Viasat Nature (ro)"
+  },
+  {
+    "group": "ROMANIA ( ROMANIA )",
+    "name": "History Channel (ro)"
+  },
+  {
+    "group": "ROMANIA ( ROMANIA )",
+    "name": "Crime and Investigation (ro)"
+  },
+  {
+    "group": "ROMANIA ( ROMANIA )",
+    "name": "Nickelodeon Ro"
+  },
+  {
+    "group": "ROMANIA ( ROMANIA )",
+    "name": "Disney Junior Ro"
+  },
+  {
+    "group": "ROMANIA ( ROMANIA )",
+    "name": "Disney Channel ro"
+  },
+  {
+    "group": "ROMANIA ( ROMANIA )",
+    "name": "Nick Junior (ro)"
+  },
+  {
+    "group": "ROMANIA ( ROMANIA )",
+    "name": "Nicktoons (ro)"
+  },
+  {
+    "group": "ROMANIA ( ROMANIA )",
+    "name": "Hora TV"
+  },
+  {
+    "group": "ROMANIA ( ROMANIA )",
+    "name": "Taraf TV"
+  },
+  {
+    "group": "ROMANIA ( ROMANIA )",
+    "name": "Trinitas TV"
+  },
+  {
+    "group": "ROMANIA ( ROMANIA )",
+    "name": "Favorit TV"
+  },
+  {
+    "group": "ROMANIA ( ROMANIA )",
+    "name": "Etno TV"
+  },
+  {
+    "group": "ROMANIA ( ROMANIA )",
+    "name": "KiSS TV ro"
+  },
+  {
+    "group": "ROMANIA ( ROMANIA )",
+    "name": "TV Europe Nova Timisoara"
+  },
+  {
+    "group": "ROMANIA ( ROMANIA )",
+    "name": "Eurosport 1 Ro"
+  },
+  {
+    "group": "HOLANDSKI ( HOLAND )",
+    "name": "Film1 Family"
+  },
+  {
+    "group": "HOLANDSKI ( HOLAND )",
+    "name": "Film1 Drama"
+  },
+  {
+    "group": "HOLANDSKI ( HOLAND )",
+    "name": "Film1 Action NL"
+  },
+  {
+    "group": "HOLANDSKI ( HOLAND )",
+    "name": "Film1 Premiere NL"
+  },
+  {
+    "group": "HOLANDSKI ( HOLAND )",
+    "name": "NPO1 NL"
+  },
+  {
+    "group": "HOLANDSKI ( HOLAND )",
+    "name": "NPO2 NL"
+  },
+  {
+    "group": "HOLANDSKI ( HOLAND )",
+    "name": "NPO3 NL"
+  },
+  {
+    "group": "HOLANDSKI ( HOLAND )",
+    "name": "RTL4 NL"
+  },
+  {
+    "group": "HOLANDSKI ( HOLAND )",
+    "name": "RTL5 NL"
+  },
+  {
+    "group": "HOLANDSKI ( HOLAND )",
+    "name": "SBS6 NL"
+  },
+  {
+    "group": "HOLANDSKI ( HOLAND )",
+    "name": "RTL7 NL"
+  },
+  {
+    "group": "HOLANDSKI ( HOLAND )",
+    "name": "RTL 8 Nl"
+  },
+  {
+    "group": "HOLANDSKI ( HOLAND )",
+    "name": "RTL Crime Nl"
+  },
+  {
+    "group": "HOLANDSKI ( HOLAND )",
+    "name": "Veronica NL"
+  },
+  {
+    "group": "HOLANDSKI ( HOLAND )",
+    "name": "NET 5"
+  },
+  {
+    "group": "HOLANDSKI ( HOLAND )",
+    "name": "Discovery NL"
+  },
+  {
+    "group": "HOLANDSKI ( HOLAND )",
+    "name": "Animal Planet Nl"
+  },
+  {
+    "group": "HOLANDSKI ( HOLAND )",
+    "name": "NGC NL"
+  },
+  {
+    "group": "HOLANDSKI ( HOLAND )",
+    "name": "NPO 1 Extra (nl)"
+  },
+  {
+    "group": "HOLANDSKI ( HOLAND )",
+    "name": "NPO Politiek en Nieuws (nl)"
+  },
+  {
+    "group": "HOLANDSKI ( HOLAND )",
+    "name": "BBC First (nl)"
+  },
+  {
+    "group": "HOLANDSKI ( HOLAND )",
+    "name": "BBC Entertainment (nl)"
+  },
+  {
+    "group": "HOLANDSKI ( HOLAND )",
+    "name": "Auto Motor Sport (nl)"
+  },
+  {
+    "group": "HOLANDSKI ( HOLAND )",
+    "name": "Cartoon Network (nl)"
+  },
+  {
+    "group": "HOLANDSKI ( HOLAND )",
+    "name": "Cartoonito (nl)"
+  },
+  {
+    "group": "HOLANDSKI ( HOLAND )",
+    "name": "Comedy Central (nl)"
+  },
+  {
+    "group": "HOLANDSKI ( HOLAND )",
+    "name": "Disney Channel (nl)"
+  },
+  {
+    "group": "HOLANDSKI ( HOLAND )",
+    "name": "DocuBox (nl)"
+  },
+  {
+    "group": "HOLANDSKI ( HOLAND )",
+    "name": "ESPN 1 (nl)"
+  },
+  {
+    "group": "HOLANDSKI ( HOLAND )",
+    "name": "ESPN 2 (nl)"
+  },
+  {
+    "group": "HOLANDSKI ( HOLAND )",
+    "name": "ESPN 3 (nl)"
+  },
+  {
+    "group": "HOLANDSKI ( HOLAND )",
+    "name": "ESPN 4 (nl)"
+  },
+  {
+    "group": "HOLANDSKI ( HOLAND )",
+    "name": "FightBox (nl)"
+  },
+  {
+    "group": "HOLANDSKI ( HOLAND )",
+    "name": "FilmBox (nl)"
+  },
+  {
+    "group": "HOLANDSKI ( HOLAND )",
+    "name": "Fox Channel (nl)"
+  },
+  {
+    "group": "HOLANDSKI ( HOLAND )",
+    "name": "History Channel (nl)"
+  },
+  {
+    "group": "HOLANDSKI ( HOLAND )",
+    "name": "National Geographic Wild (nl)"
+  },
+  {
+    "group": "HOLANDSKI ( HOLAND )",
+    "name": "Nick Jr (nl)"
+  },
+  {
+    "group": "HOLANDSKI ( HOLAND )",
+    "name": "Nickelodeon (nl)"
+  },
+  {
+    "group": "HOLANDSKI ( HOLAND )",
+    "name": "RTL Lounge (nl)"
+  },
+  {
+    "group": "HOLANDSKI ( HOLAND )",
+    "name": "RTL Telekids (nl)"
+  },
+  {
+    "group": "HOLANDSKI ( HOLAND )",
+    "name": "RTL Z (nl)"
+  },
+  {
+    "group": "HOLANDSKI ( HOLAND )",
+    "name": "SBS 9 (nl)"
+  },
+  {
+    "group": "HOLANDSKI ( HOLAND )",
+    "name": "Ziggo Sport Docu (nl)"
+  },
+  {
+    "group": "HOLANDSKI ( HOLAND )",
+    "name": "Ziggo Sport Extra (nl)"
+  },
+  {
+    "group": "HOLANDSKI ( HOLAND )",
+    "name": "Ziggo Sport Golf (nl)"
+  },
+  {
+    "group": "HOLANDSKI ( HOLAND )",
+    "name": "Ziggo Sport Racing (nl)"
+  },
+  {
+    "group": "HOLANDSKI ( HOLAND )",
+    "name": "Ziggo Sport Select (nl)"
+  },
+  {
+    "group": "HOLANDSKI ( HOLAND )",
+    "name": "Ziggo Sport Voetbal (nl)"
+  },
+  {
+    "group": "SLOVACKI (BEZ GARANCIJE)",
+    "name": "STV1 HD"
+  },
+  {
+    "group": "SLOVACKI (BEZ GARANCIJE)",
+    "name": "STV2 HD"
+  },
+  {
+    "group": "SLOVACKI (BEZ GARANCIJE)",
+    "name": "TV Nova SK"
+  },
+  {
+    "group": "SLOVACKI (BEZ GARANCIJE)",
+    "name": "Doma sk"
+  },
+  {
+    "group": "SLOVACKI (BEZ GARANCIJE)",
+    "name": "TV JoJ",
+    "raw_name": "TV JoJ "
+  },
+  {
+    "group": "SLOVACKI (BEZ GARANCIJE)",
+    "name": "TV JoJ PluS"
+  },
+  {
+    "group": "SLOVACKI (BEZ GARANCIJE)",
+    "name": "Joj +1"
+  },
+  {
+    "group": "SLOVACKI (BEZ GARANCIJE)",
+    "name": "Joj Cinema +1"
+  },
+  {
+    "group": "SLOVACKI (BEZ GARANCIJE)",
+    "name": "Joj Svet"
+  },
+  {
+    "group": "SLOVACKI (BEZ GARANCIJE)",
+    "name": "Joj Wau"
+  },
+  {
+    "group": "SLOVACKI (BEZ GARANCIJE)",
+    "name": "Joj 24"
+  },
+  {
+    "group": "SLOVACKI (BEZ GARANCIJE)",
+    "name": "TV JoJ Sport"
+  },
+  {
+    "group": "SLOVACKI (BEZ GARANCIJE)",
+    "name": "Jojko TV"
+  },
+  {
+    "group": "SLOVACKI (BEZ GARANCIJE)",
+    "name": "DajTo TV"
+  },
+  {
+    "group": "SLOVACKI (BEZ GARANCIJE)",
+    "name": "RTVS 24HD"
+  },
+  {
+    "group": "SLOVACKI (BEZ GARANCIJE)",
+    "name": "Markiza TV"
+  },
+  {
+    "group": "SLOVACKI (BEZ GARANCIJE)",
+    "name": "Markiza +1"
+  },
+  {
+    "group": "SLOVACKI (BEZ GARANCIJE)",
+    "name": "markiza Krimi HD"
+  },
+  {
+    "group": "SLOVACKI (BEZ GARANCIJE)",
+    "name": "Sport TV Sk"
+  },
+  {
+    "group": "SLOVACKI (BEZ GARANCIJE)",
+    "name": "Lala TV"
+  },
+  {
+    "group": "SLOVACKI (BEZ GARANCIJE)",
+    "name": "HaHa TV"
+  },
+  {
+    "group": "SLOVACKI (BEZ GARANCIJE)",
+    "name": "Senzi TV"
+  },
+  {
+    "group": "SLOVACKI (BEZ GARANCIJE)",
+    "name": "Ta3 TV"
+  },
+  {
+    "group": "SLOVACKI (BEZ GARANCIJE)",
+    "name": "TV Lux"
+  },
+  {
+    "group": "INTER. ( INTERNATIONAL )",
+    "name": "1 Be"
+  },
+  {
+    "group": "INTER. ( INTERNATIONAL )",
+    "name": "2BE Belgien"
+  },
+  {
+    "group": "INTER. ( INTERNATIONAL )",
+    "name": "be Cine MaX"
+  },
+  {
+    "group": "INTER. ( INTERNATIONAL )",
+    "name": "TF1"
+  },
+  {
+    "group": "INTER. ( INTERNATIONAL )",
+    "name": "France 2"
+  },
+  {
+    "group": "INTER. ( INTERNATIONAL )",
+    "name": "France 3",
+    "raw_name": "France 3\t"
+  },
+  {
+    "group": "INTER. ( INTERNATIONAL )",
+    "name": "France 5"
+  },
+  {
+    "group": "INTER. ( INTERNATIONAL )",
+    "name": "Suisse RTS 1"
+  },
+  {
+    "group": "INTER. ( INTERNATIONAL )",
+    "name": "M6 Fr"
+  },
+  {
+    "group": "INTER. ( INTERNATIONAL )",
+    "name": "RTL9  Fr"
+  },
+  {
+    "group": "INTER. ( INTERNATIONAL )",
+    "name": "Canal+ Fra"
+  },
+  {
+    "group": "INTER. ( INTERNATIONAL )",
+    "name": "DISNEY France"
+  },
+  {
+    "group": "INTER. ( INTERNATIONAL )",
+    "name": "CartOOn France"
+  },
+  {
+    "group": "INTER. ( INTERNATIONAL )",
+    "name": "CNN"
+  },
+  {
+    "group": "INTER. ( INTERNATIONAL )",
+    "name": "BBC News"
+  },
+  {
+    "group": "INTER. ( INTERNATIONAL )",
+    "name": "DW News Int"
+  },
+  {
+    "group": "INTER. ( INTERNATIONAL )",
+    "name": "Blomberg  News"
+  },
+  {
+    "group": "INTER. ( INTERNATIONAL )",
+    "name": "Fox News USA"
+  },
+  {
+    "group": "INTER. ( INTERNATIONAL )",
+    "name": "TV5 Monde"
+  },
+  {
+    "group": "INTER. ( INTERNATIONAL )",
+    "name": "TRT World"
+  },
+  {
+    "group": "INTER. ( INTERNATIONAL )",
+    "name": "Al Jazeera Int"
+  },
+  {
+    "group": "INTER. ( INTERNATIONAL )",
+    "name": "RTL Tele Letzebuerg"
+  },
+  {
+    "group": "POLJACI (BEZ GARANCIJE)",
+    "name": "TVP 1 (pol)"
+  },
+  {
+    "group": "POLJACI (BEZ GARANCIJE)",
+    "name": "TVP 2 (pol)"
+  },
+  {
+    "group": "POLJACI (BEZ GARANCIJE)",
+    "name": "TVP Info (pl)"
+  },
+  {
+    "group": "POLJACI (BEZ GARANCIJE)",
+    "name": "TVN 24 (pl)"
+  },
+  {
+    "group": "POLJACI (BEZ GARANCIJE)",
+    "name": "TV4 (pol)"
+  },
+  {
+    "group": "POLJACI (BEZ GARANCIJE)",
+    "name": "TVP Sport (pl)"
+  },
+  {
+    "group": "POLJACI (BEZ GARANCIJE)",
+    "name": "Polsat Sport 1 (pl)"
+  },
+  {
+    "group": "POLJACI (BEZ GARANCIJE)",
+    "name": "Polsat Sport 2 (pl)"
+  },
+  {
+    "group": "POLJACI (BEZ GARANCIJE)",
+    "name": "Polsat Sport 3 (pl)"
+  },
+  {
+    "group": "POLJACI (BEZ GARANCIJE)",
+    "name": "Eleven Sports 1 (pl)"
+  },
+  {
+    "group": "POLJACI (BEZ GARANCIJE)",
+    "name": "Eleven Sports 2 (pl)"
+  },
+  {
+    "group": "POLJACI (BEZ GARANCIJE)",
+    "name": "Eleven Sports 3 (pl)"
+  },
+  {
+    "group": "POLJACI (BEZ GARANCIJE)",
+    "name": "Eleven Sports 4 (pl)"
+  },
+  {
+    "group": "POLJACI (BEZ GARANCIJE)",
+    "name": "Polsat Film (pl)"
+  },
+  {
+    "group": "POLJACI (BEZ GARANCIJE)",
+    "name": "HBO 1 (pl)"
+  },
+  {
+    "group": "POLJACI (BEZ GARANCIJE)",
+    "name": "HBO 2 (pl)"
+  },
+  {
+    "group": "POLJACI (BEZ GARANCIJE)",
+    "name": "HBO 3 (pl)"
+  },
+  {
+    "group": "POLJACI (BEZ GARANCIJE)",
+    "name": "AXN (pl)"
+  },
+  {
+    "group": "POLJACI (BEZ GARANCIJE)",
+    "name": "AMC (pl)"
+  },
+  {
+    "group": "POLJACI (BEZ GARANCIJE)",
+    "name": "Kino Polska (pl)"
+  },
+  {
+    "group": "POLJACI (BEZ GARANCIJE)",
+    "name": "Animal Planet (pl)"
+  },
+  {
+    "group": "POLJACI (BEZ GARANCIJE)",
+    "name": "National Geographic (pl)"
+  },
+  {
+    "group": "POLJACI (BEZ GARANCIJE)",
+    "name": "Polsat Viasat History (pl)"
+  },
+  {
+    "group": "POLJACI (BEZ GARANCIJE)",
+    "name": "Polsat Viasat Nature (pl)"
+  },
+  {
+    "group": "POLJACI (BEZ GARANCIJE)",
+    "name": "Nickelodeon (pl)"
+  },
+  {
+    "group": "POLJACI (BEZ GARANCIJE)",
+    "name": "Nicktoons (pl)"
+  },
+  {
+    "group": "POLJACI (BEZ GARANCIJE)",
+    "name": "Nick Junior (pl)"
+  },
+  {
+    "group": "POLJACI (BEZ GARANCIJE)",
+    "name": "Polsat Music (pl)"
+  },
+  {
+    "group": "POLJACI (BEZ GARANCIJE)",
+    "name": "Polsay News (pl)"
+  },
+  {
+    "group": "POLJACI (BEZ GARANCIJE)",
+    "name": "Disney Channel (pol)"
+  },
+  {
+    "group": "TEST",
+    "name": "HD Fashion",
+    "raw_name": "HD Fashion "
+  },
+  {
+    "group": "TEST",
+    "name": "IR stream 720p 25fps"
+  },
+  {
+    "group": "TEST",
+    "name": "Ye stream 720p 25fps"
+  },
+  {
+    "group": "TEST",
+    "name": "Ma stream 720p 25fps"
+  },
+  {
+    "group": "TEST",
+    "name": "IR stream 720p 50fps"
+  },
+  {
+    "group": "TEST",
+    "name": "Timisoara TV"
+  },
+  {
+    "group": "TEST",
+    "name": "Com plus"
+  },
+  {
+    "group": "RUSSIA",
+    "name": "Russia 24h"
+  },
+  {
+    "group": "RUSSIA",
+    "name": "Perviy Kanal Ru"
+  },
+  {
+    "group": "RUSSIA",
+    "name": "Hollywood Rus"
+  },
+  {
+    "group": "RUSSIA",
+    "name": "NTV Mir"
+  },
+  {
+    "group": "RUSSIA",
+    "name": "Pyatyy Kanal (ru)"
+  },
+  {
+    "group": "RUSSIA",
+    "name": "TNT Russie"
+  },
+  {
+    "group": "RUSSIA",
+    "name": "Rossija 1"
+  },
+  {
+    "group": "DEUTSCHE   ( GERMANY )",
+    "name": "Film Select 1 (DE)"
+  },
+  {
+    "group": "DEUTSCHE   ( GERMANY )",
+    "name": "FILM Select 2 (DE)"
+  },
+  {
+    "group": "DEUTSCHE   ( GERMANY )",
+    "name": "FILM Select 3 (DE)"
+  },
+  {
+    "group": "DEUTSCHE   ( GERMANY )",
+    "name": "FILM Select 4 (DE)"
+  },
+  {
+    "group": "DEUTSCHE   ( GERMANY )",
+    "name": "FILM Select 5 (DE)"
+  },
+  {
+    "group": "DEUTSCHE   ( GERMANY )",
+    "name": "FILM Select 6 (DE)"
+  },
+  {
+    "group": "DEUTSCHE   ( GERMANY )",
+    "name": "FILM Select 7 (DE)"
+  },
+  {
+    "group": "DEUTSCHE   ( GERMANY )",
+    "name": "FILM Select 8 (DE)"
+  },
+  {
+    "group": "MADJARSKI ( HUNGARY )",
+    "name": "Duna TV HU"
+  },
+  {
+    "group": "MADJARSKI ( HUNGARY )",
+    "name": "DunaWorld HU",
+    "raw_name": "DunaWorld HU\t"
+  },
+  {
+    "group": "MADJARSKI ( HUNGARY )",
+    "name": "M1 HU"
+  },
+  {
+    "group": "MADJARSKI ( HUNGARY )",
+    "name": "M2 HU"
+  },
+  {
+    "group": "MADJARSKI ( HUNGARY )",
+    "name": "M5"
+  },
+  {
+    "group": "MADJARSKI ( HUNGARY )",
+    "name": "RTL2 H"
+  },
+  {
+    "group": "MADJARSKI ( HUNGARY )",
+    "name": "RTL Klub Hu"
+  },
+  {
+    "group": "MADJARSKI ( HUNGARY )",
+    "name": "RTLplus HU"
+  },
+  {
+    "group": "MADJARSKI ( HUNGARY )",
+    "name": "CooL H",
+    "raw_name": "CooL H\t"
+  },
+  {
+    "group": "MADJARSKI ( HUNGARY )",
+    "name": "M plus HU"
+  },
+  {
+    "group": "MADJARSKI ( HUNGARY )",
+    "name": "TV 2  HU"
+  },
+  {
+    "group": "MADJARSKI ( HUNGARY )",
+    "name": "TV 4 Hu"
+  },
+  {
+    "group": "MADJARSKI ( HUNGARY )",
+    "name": "Film4 HU"
+  },
+  {
+    "group": "MADJARSKI ( HUNGARY )",
+    "name": "Film Plus HU"
+  },
+  {
+    "group": "MADJARSKI ( HUNGARY )",
+    "name": "Super 2 Hu"
+  },
+  {
+    "group": "MADJARSKI ( HUNGARY )",
+    "name": "Prime TV HU"
+  },
+  {
+    "group": "MADJARSKI ( HUNGARY )",
+    "name": "Magyar ATV"
+  },
+  {
+    "group": "MADJARSKI ( HUNGARY )",
+    "name": "Cinemax2 HU"
+  },
+  {
+    "group": "MADJARSKI ( HUNGARY )",
+    "name": "NatGeo HU"
+  },
+  {
+    "group": "MADJARSKI ( HUNGARY )",
+    "name": "Megamax Hu"
+  },
+  {
+    "group": "MADJARSKI ( HUNGARY )",
+    "name": "NickToons HU"
+  },
+  {
+    "group": "MADJARSKI ( HUNGARY )",
+    "name": "Minimax HU"
+  },
+  {
+    "group": "MADJARSKI ( HUNGARY )",
+    "name": "Slager TV Hu"
+  },
+  {
+    "group": "MADJARSKI ( HUNGARY )",
+    "name": "M4 Sport TV"
+  },
+  {
+    "group": "MADJARSKI ( HUNGARY )",
+    "name": "Sport 1 Hu"
+  },
+  {
+    "group": "MADJARSKI ( HUNGARY )",
+    "name": "Sport 2 Hu"
+  },
+  {
+    "group": "TURKISH ( TURKISH )",
+    "name": "ATV Tr"
+  },
+  {
+    "group": "TURKISH ( TURKISH )",
+    "name": "Show Tr"
+  },
+  {
+    "group": "TURKISH ( TURKISH )",
+    "name": "Kanal D Tr"
+  },
+  {
+    "group": "TURKISH ( TURKISH )",
+    "name": "TRT-1"
+  },
+  {
+    "group": "TURKISH ( TURKISH )",
+    "name": "Star TV Tr"
+  },
+  {
+    "group": "TURKISH ( TURKISH )",
+    "name": "Show Max"
+  },
+  {
+    "group": "TURKISH ( TURKISH )",
+    "name": "Fox-NOW Tr"
+  },
+  {
+    "group": "TURKISH ( TURKISH )",
+    "name": "Kanal 7 Tr"
+  },
+  {
+    "group": "TURKISH ( TURKISH )",
+    "name": "TV 8 Tr"
+  },
+  {
+    "group": "TURKISH ( TURKISH )",
+    "name": "TV 8.5 Tr"
+  },
+  {
+    "group": "TURKISH ( TURKISH )",
+    "name": "TRT Cocuk"
+  },
+  {
+    "group": "TURKISH ( TURKISH )",
+    "name": "NTV Turkiye"
+  },
+  {
+    "group": "TURKISH ( TURKISH )",
+    "name": "A Haber"
+  },
+  {
+    "group": "TURKISH ( TURKISH )",
+    "name": "CNN Turk"
+  },
+  {
+    "group": "TURKISH ( TURKISH )",
+    "name": "Kanal 24 tr"
+  },
+  {
+    "group": "TURKISH ( TURKISH )",
+    "name": "Dream Turk tv"
+  },
+  {
+    "group": "ALBANIA ( ALBANIA )",
+    "name": "Report TV ALB"
+  },
+  {
+    "group": "ALBANIA ( ALBANIA )",
+    "name": "TVSH"
+  },
+  {
+    "group": "ALBANIA ( ALBANIA )",
+    "name": "TVSH 2"
+  },
+  {
+    "group": "ALBANIA ( ALBANIA )",
+    "name": "TVSH News"
+  },
+  {
+    "group": "ALBANIA ( ALBANIA )",
+    "name": "RTK 1"
+  },
+  {
+    "group": "ALBANIA ( ALBANIA )",
+    "name": "RTK Sat"
+  },
+  {
+    "group": "ALBANIA ( ALBANIA )",
+    "name": "MRT2"
+  },
+  {
+    "group": "ALBANIA ( ALBANIA )",
+    "name": "AlsatM"
+  },
+  {
+    "group": "ALBANIA ( ALBANIA )",
+    "name": "Top Channel HD"
+  },
+  {
+    "group": "ALBANIA ( ALBANIA )",
+    "name": "Klan TV Mk"
+  },
+  {
+    "group": "ALBANIA ( ALBANIA )",
+    "name": "Klan Tv"
+  },
+  {
+    "group": "ALBANIA ( ALBANIA )",
+    "name": "Klan Plus"
+  },
+  {
+    "group": "ALBANIA ( ALBANIA )",
+    "name": "Vizion Plus"
+  },
+  {
+    "group": "ALBANIA ( ALBANIA )",
+    "name": "TV Shenja"
+  },
+  {
+    "group": "ALBANIA ( ALBANIA )",
+    "name": "Film Max"
+  },
+  {
+    "group": "ALBANIA ( ALBANIA )",
+    "name": "Opoja TV"
+  },
+  {
+    "group": "ALBANIA ( ALBANIA )",
+    "name": "Tring KidS"
+  },
+  {
+    "group": "ALBANIA ( ALBANIA )",
+    "name": "Tring History"
+  },
+  {
+    "group": "ALBANIA ( ALBANIA )",
+    "name": "Tring Planet"
+  },
+  {
+    "group": "ALBANIA ( ALBANIA )",
+    "name": "Tring World"
+  },
+  {
+    "group": "ALBANIA ( ALBANIA )",
+    "name": "Tring Shqip"
+  },
+  {
+    "group": "ALBANIA ( ALBANIA )",
+    "name": "Tring Tring",
+    "raw_name": "Tring Tring "
+  },
+  {
+    "group": "ALBANIA ( ALBANIA )",
+    "name": "Tring Action"
+  },
+  {
+    "group": "ALBANIA ( ALBANIA )",
+    "name": "Tring Fantasy"
+  },
+  {
+    "group": "ALBANIA ( ALBANIA )",
+    "name": "Tring Comedy"
+  },
+  {
+    "group": "ALBANIA ( ALBANIA )",
+    "name": "Tring Collection"
+  },
+  {
+    "group": "SKANDINAVIA ( SCANDINAVIA )",
+    "name": "SVT 1"
+  },
+  {
+    "group": "SKANDINAVIA ( SCANDINAVIA )",
+    "name": "SVT 2"
+  },
+  {
+    "group": "SKANDINAVIA ( SCANDINAVIA )",
+    "name": "DR 1"
+  },
+  {
+    "group": "SKANDINAVIA ( SCANDINAVIA )",
+    "name": "DR 2"
+  },
+  {
+    "group": "SKANDINAVIA ( SCANDINAVIA )",
+    "name": "Tv 2 DK"
+  },
+  {
+    "group": "SKANDINAVIA ( SCANDINAVIA )",
+    "name": "DK4"
+  },
+  {
+    "group": "SKANDINAVIA ( SCANDINAVIA )",
+    "name": "TV2 News"
+  },
+  {
+    "group": "SKANDINAVIA ( SCANDINAVIA )",
+    "name": "Canal 9 DK"
+  },
+  {
+    "group": "SKANDINAVIA ( SCANDINAVIA )",
+    "name": "Discovery dk"
+  },
+  {
+    "group": "SKANDINAVIA ( SCANDINAVIA )",
+    "name": "Kanal 5 dk"
+  },
+  {
+    "group": "ITALY ( ITALY )",
+    "name": "Rai Uno"
+  },
+  {
+    "group": "ITALY ( ITALY )",
+    "name": "Rai Due"
+  },
+  {
+    "group": "ITALY ( ITALY )",
+    "name": "Rai Tre"
+  },
+  {
+    "group": "ITALY ( ITALY )",
+    "name": "Rai Sport 1"
+  },
+  {
+    "group": "ITALY ( ITALY )",
+    "name": "Italia 1"
+  },
+  {
+    "group": "ITALY ( ITALY )",
+    "name": "TV 8"
+  },
+  {
+    "group": "ITALY ( ITALY )",
+    "name": "Retequattro"
+  },
+  {
+    "group": "ITALY ( ITALY )",
+    "name": "Canale 5"
+  },
+  {
+    "group": "ITALY ( ITALY )",
+    "name": "La7"
+  },
+  {
+    "group": "ITALY ( ITALY )",
+    "name": "20 Mediaset"
+  },
+  {
+    "group": "ITALY ( ITALY )",
+    "name": "Mediaset Extra"
+  },
+  {
+    "group": "ITALY ( ITALY )",
+    "name": "Mediaset Italia Due"
+  },
+  {
+    "group": "ITALY ( ITALY )",
+    "name": "La 5"
+  },
+  {
+    "group": "ITALY ( ITALY )",
+    "name": "Nove"
+  },
+  {
+    "group": "ITALY ( ITALY )",
+    "name": "Iris"
+  },
+  {
+    "group": "ITALY ( ITALY )",
+    "name": "DMAX HD"
+  },
+  {
+    "group": "ITALY ( ITALY )",
+    "name": "TOPcrime"
+  },
+  {
+    "group": "ITALY ( ITALY )",
+    "name": "Boing"
+  },
+  {
+    "group": "TEST",
+    "name": "Al jazeera balkans novi"
+  },
+  {
+    "group": "TEST",
+    "name": "D 1"
+  },
+  {
+    "group": "TEST",
+    "name": "D 2"
+  },
+  {
+    "group": "TEST",
+    "name": "Test 3 (pur)"
+  },
+  {
+    "group": "TEST",
+    "name": "Test 9"
+  },
+  {
+    "group": "SVAJCAR. (BEZ GARANCIJE)",
+    "name": "SRF 1 (ch)"
+  },
+  {
+    "group": "SVAJCAR. (BEZ GARANCIJE)",
+    "name": "SRF 2 (ch)"
+  },
+  {
+    "group": "SVAJCAR. (BEZ GARANCIJE)",
+    "name": "SRF Info (ch)"
+  },
+  {
+    "group": "SVAJCAR. (BEZ GARANCIJE)",
+    "name": "RTS Un (ch)"
+  },
+  {
+    "group": "SVAJCAR. (BEZ GARANCIJE)",
+    "name": "RTS Deux (ch)"
+  },
+  {
+    "group": "SVAJCAR. (BEZ GARANCIJE)",
+    "name": "Star TV (ch)"
+  },
+  {
+    "group": "SVAJCAR. (BEZ GARANCIJE)",
+    "name": "TV24 (ch)"
+  },
+  {
+    "group": "SVAJCAR. (BEZ GARANCIJE)",
+    "name": "Rouge TV (ch)"
+  },
+  {
+    "group": "SVAJCAR. (BEZ GARANCIJE)",
+    "name": "Blue Zoom (ch)"
+  },
+  {
+    "group": "SVAJCAR. (BEZ GARANCIJE)",
+    "name": "RSI La 1 (ch)"
+  },
+  {
+    "group": "SVAJCAR. (BEZ GARANCIJE)",
+    "name": "RSI La 2 (ch)"
+  }
+]

@@ -62,14 +62,14 @@ data class AppSettings(
 )
 
 data class CloudConfig(
-    val githubOwner: String = "",
-    val githubRepo: String = "exyu-epg-cloud",
+    val githubOwner: String = "moon123frenky",
+    val githubRepo: String = "Epg",
     val githubBranch: String = "main",
     val githubToken: String = "",
     val cloudCronHourUtc: Int = 3,
     val lastDeployedAt: Long? = null,
-    val lastCloudUrl: String = "",
-    val lastDeployMessage: String = "",
+    val lastCloudUrl: String = "https://raw.githubusercontent.com/moon123frenky/Epg/main/epg.xml.gz",
+    val lastDeployMessage: String = "GitHub Actions aktivan (dnevno ažuriranje u 03:15 UTC)",
 ) {
     val isConfigured: Boolean
         get() = githubOwner.isNotBlank() && githubRepo.isNotBlank() && githubToken.isNotBlank()

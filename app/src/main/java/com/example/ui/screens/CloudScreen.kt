@@ -81,8 +81,8 @@ fun CloudScreen(
     pythonScriptProvider: () -> String,
     modifier: Modifier = Modifier,
 ) {
-    var owner by rememberSaveable { mutableStateOf(uiState.cloudConfig.githubOwner) }
-    var repo by rememberSaveable { mutableStateOf(uiState.cloudConfig.githubRepo.ifBlank { "exyu-epg-cloud" }) }
+    var owner by rememberSaveable { mutableStateOf(uiState.cloudConfig.githubOwner.ifBlank { "moon123frenky" }) }
+    var repo by rememberSaveable { mutableStateOf(uiState.cloudConfig.githubRepo.ifBlank { "Epg" }) }
     var branch by rememberSaveable { mutableStateOf(uiState.cloudConfig.githubBranch.ifBlank { "main" }) }
     var token by rememberSaveable { mutableStateOf(uiState.cloudConfig.githubToken) }
     var cronHourUtc by rememberSaveable { mutableIntStateOf(uiState.cloudConfig.cloudCronHourUtc) }
@@ -100,7 +100,7 @@ fun CloudScreen(
 
     val draftConfig = uiState.cloudConfig.copy(
         githubOwner = owner.trim(),
-        githubRepo = repo.trim().ifBlank { "exyu-epg-cloud" },
+        githubRepo = repo.trim().ifBlank { "Epg" },
         githubBranch = branch.trim().ifBlank { "main" },
         githubToken = token.trim(),
         cloudCronHourUtc = cronHourUtc,

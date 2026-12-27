@@ -73,14 +73,16 @@ class SettingsStore(private val context: Context) {
 
     val cloudConfig: Flow<CloudConfig> = context.epgDataStore.data.map { prefs ->
         CloudConfig(
-            githubOwner = prefs[Keys.GH_OWNER] ?: "",
-            githubRepo = prefs[Keys.GH_REPO] ?: "exyu-epg-cloud",
+            githubOwner = prefs[Keys.GH_OWNER] ?: "moon123frenky",
+            githubRepo = prefs[Keys.GH_REPO] ?: "Epg",
             githubBranch = prefs[Keys.GH_BRANCH] ?: "main",
             githubToken = prefs[Keys.GH_TOKEN] ?: "",
             cloudCronHourUtc = prefs[Keys.GH_CRON_HOUR_UTC] ?: 3,
             lastDeployedAt = prefs[Keys.GH_LAST_DEPLOYED_AT],
-            lastCloudUrl = prefs[Keys.GH_LAST_CLOUD_URL] ?: "",
-            lastDeployMessage = prefs[Keys.GH_LAST_DEPLOY_MESSAGE] ?: "",
+            lastCloudUrl = prefs[Keys.GH_LAST_CLOUD_URL]
+                ?: "https://raw.githubusercontent.com/moon123frenky/Epg/main/epg.xml.gz",
+            lastDeployMessage = prefs[Keys.GH_LAST_DEPLOY_MESSAGE]
+                ?: "GitHub Actions aktivan (dnevno ažuriranje u 03:15 UTC)",
         )
     }
 
@@ -118,8 +120,8 @@ class SettingsStore(private val context: Context) {
 
     suspend fun saveCloudConfig(config: CloudConfig) {
         context.epgDataStore.edit { prefs ->
-            prefs[Keys.GH_OWNER] = config.githubOwner.trim()
-            prefs[Keys.GH_REPO] = config.githubRepo.trim().ifBlank { "exyu-epg-cloud" }
+            prefs[Keys.GH_OWNER] = config.githubOwner.trim().ifBlank { "moon123frenky" }
+            prefs[Keys.GH_REPO] = config.githubRepo.trim().ifBlank { "Epg" }
             prefs[Keys.GH_BRANCH] = config.githubBranch.trim().ifBlank { "main" }
             prefs[Keys.GH_TOKEN] = config.githubToken.trim()
             prefs[Keys.GH_CRON_HOUR_UTC] = config.cloudCronHourUtc.coerceIn(0, 23)

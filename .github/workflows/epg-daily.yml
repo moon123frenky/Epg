@@ -1,9 +1,10 @@
-name: Daily Ex-YU EPG Update
+name: Daily EPG Cloud Update
 
 on:
   push:
     paths:
       - 'scripts/merge_epg.py'
+      - 'scripts/playlist_channels.json'
       - '.github/workflows/epg-daily.yml'
   schedule:
     - cron: '15 3 * * *'
@@ -24,7 +25,7 @@ jobs:
         with:
           python-version: '3.12'
 
-      - name: Fetch and merge 6 Ex-YU EPG sources
+      - name: Fetch, match playlist channels and build epg.xml.gz
         run: python3 scripts/merge_epg.py
 
       - name: Commit updated epg.xml.gz
@@ -35,6 +36,6 @@ jobs:
           if git diff --cached --quiet; then
             echo "No EPG changes detected."
           else
-            git commit -m "chore(epg): daily merged Ex-YU EPG update"
+            git commit -m "chore(epg): daily matched playlist EPG update"
             git push origin HEAD:${{ github.ref_name }}
           fi
